@@ -30,6 +30,19 @@
     status: 'scheduled'
   },
 
+  // #################### 90 Days BCS Courses Exam######################
+{
+    examId: 'bcseb90d-day-01',
+    title: 'পরীক্ষা 01: BCSpark ৯০ দিনের বিসিএস প্রিলিমিনারি প্রস্তুতি কোর্স — Day 01 (Night Evaluation Test)',
+    scheduledDateTime: '2026-12-04T20:00:00+06:00',
+    questions: 50,
+    marks: 50,
+    description: 'BCSpark ৯০ দিনের বিসিএস প্রিলিমিনারি প্রস্তুতি কোর্স — Day 01 (Night Evaluation Test)',
+    route: '/question-bank/BCSEB90D/day-01-bcs-exam',
+    status: 'scheduled',
+    isCombined: true
+  },
+
   // ####################Courses Exam######################
     {
     examId: 'govjobfc-day-024',

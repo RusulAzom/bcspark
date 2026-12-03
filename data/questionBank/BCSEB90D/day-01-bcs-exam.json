@@ -1,0 +1,710 @@
+{
+  "examInfo": {
+    "examName": "BCSpark ৯০ দিনের বিসিএস প্রিলিমিনারি প্রস্তুতি কোর্স — Day 01 (Night Evaluation Test)",
+    "examType": "daily_evaluation",
+    "totalMarks": "50",
+    "totalQuestions": 50
+  },
+  "questions": [
+    {
+      "id": 1,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "ধ্বনি ও বর্ণ",
+      "q": "ধ্বনি ও বর্ণের সম্পর্কের ক্ষেত্রে নিচের কোনটি সঠিক?",
+      "options": [
+        "ধ্বনি হলো দৃশ্যমান এবং বর্ণ হলো শ্রুতিগ্রাহ্য",
+        "ধ্বনি হলো বিমূর্ত এবং বর্ণ হলো মূর্ত বা দৃশ্যমান",
+        "ধ্বনি এবং বর্ণ উভয়ই লিখিত রূপ",
+        "ধ্বনি কেবল চোখের সাহায্যে অনুভব করা যায়"
+      ],
+      "ans": 1,
+      "explain": "মানুষের মুখনিঃসৃত অর্থবোধক আওয়াজ হলো ধ্বনি, যা বিমূর্ত (Abstract)। আর ধ্বনির দৃশ্যমান বা লিখিত প্রতীক হলো বর্ণ, যা মূর্ত (Concrete)।"
+    },
+    {
+      "id": 2,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "ধ্বনি ও বর্ণ",
+      "q": "বাংলা বর্ণমালায় মোট কতটি অর্ধমাত্রার বর্ণ রয়েছে?",
+      "options": [
+        "৬টি",
+        "৭টি",
+        "৮টি",
+        "১০টি"
+      ],
+      "ans": 2,
+      "explain": "বাংলা বর্ণমালায় মোট অর্ধমাত্রার বর্ণ ৮টি। স্বরবর্ণের ১টি (ঋ) এবং ব্যঞ্জনবর্ণের ৭টি (খ, গ, ণ, থ, ধ, প, শ)।"
+    },
+    {
+      "id": 3,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "ধ্বনি ও বর্ণ",
+      "q": "বাংলা ভাষায় মৌলিক স্বরধ্বনি মোট কতটি?",
+      "options": [
+        "৭টি",
+        "৯টি",
+        "১১টি",
+        "২৫টি"
+      ],
+      "ans": 0,
+      "explain": "বাংলা স্বরবর্ণ ১১টি হলেও মৌলিক স্বরধ্বনি মোট ৭টি (অ, আ, ই, উ, এ, ও, æ)। ধ্বনিবিজ্ঞানী ড. মুহম্মদ আব্দুল হাই বাংলা স্বরধ্বনিতে 'æ' ধ্বনিটি উপস্থাপন করেন।"
+    },
+    {
+      "id": 4,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "ধ্বনি ও বর্ণ",
+      "q": "কোন স্বরবর্ণটির কোনো সংক্ষিপ্ত রূপ বা 'কার' চিহ্ন নেই?",
+      "options": [
+        "আ",
+        "ই",
+        "অ",
+        "ঋ"
+      ],
+      "ans": 2,
+      "explain": "স্বরবর্ণের সংক্ষিপ্ত রূপকে 'কার' বলা হয়। স্বরবর্ণ ১১টির মধ্যে ১০টির কার চিহ্ন আছে। 'অ' স্বরবর্ণটির কোনো কার চিহ্ন নেই, তাই একে 'লীন বর্ণ' বা প্রচ্ছন্ন বর্ণ বলা হয়।"
+    },
+    {
+      "id": 5,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "ধ্বনি ও বর্ণ",
+      "q": "বাংলা ভাষায় লিখিত যৌগিক স্বরবর্ণ সংখ্যা কতটি?",
+      "options": [
+        "২টি",
+        "৭টি",
+        "১১টি",
+        "২৫টি"
+      ],
+      "ans": 0,
+      "explain": "বাংলা ভাষায় মোট যৌগিক স্বরধ্বনি ২৫টি, তবে লিখিত যৌগিক স্বরবর্ণ মোট ২টি— 'ঐ' (অ/ও+ই) এবং 'ঔ' (ও+উ)।"
+    },
+    {
+      "id": 6,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "ধ্বনি ও বর্ণ",
+      "q": "উচ্চারণ স্থান অনুযায়ী 'ত-বর্গ'-এর বর্ণসমূহের ধ্বনিগত শ্রেণিনাম কোনটি?",
+      "options": [
+        "কণ্ঠ্য ধ্বনি",
+        "তালব্য ধ্বনি",
+        "মূর্ধন্য ধ্বনি",
+        "দন্ত্য ধ্বনি"
+      ],
+      "ans": 3,
+      "explain": "ত-বর্গের বর্ণগুলো (ত, থ, দ, ধ, ন) উচ্চারণের সময় জিহ্বা উপরের দাঁতের পাটি স্পর্শ করে, তাই এগুলো দন্ত্য ধ্বনি।"
+    },
+    {
+      "id": 7,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "ধ্বনি ও বর্ণ",
+      "q": "নিচের কোনটি দন্ত্য মহাপ্রাণ ধ্বনি?",
+      "options": [
+        "ত",
+        "থ",
+        "দ",
+        "ন"
+      ],
+      "ans": 1,
+      "explain": "ত-বর্গের ২য় বর্ণ 'থ' হলো দন্ত্য অঘোষ মহাপ্রাণ ধ্বনি। 'ত' অল্পপ্রাণ এবং 'দ' ঘোষ অল্পপ্রাণ ধ্বনি।"
+    },
+    {
+      "id": 8,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "ধ্বনি ও বর্ণ",
+      "q": "উচ্চারণ রীতি অনুযায়ী বর্গের কোন বর্ণগুলো মহাপ্রাণ ধ্বনি হিসেবে পরিচিত?",
+      "options": [
+        "১ম ও ৩য় বর্ণ",
+        "২য় ও ৪থ বর্ণ",
+        "১ম ও ২য় বর্ণ",
+        "৩য় ও ৫ম বর্ণ"
+      ],
+      "ans": 1,
+      "explain": "যেসব ধ্বনি উচ্চারণের সময় বাতাসের চাপের আধিক্য থাকে এবং 'হ' জাতীয় ধ্বনি যুক্ত হয়, সেগুলোকে মহাপ্রাণ ধ্বনি বলে। স্পর্শ বর্গের ২য় ও ৪থ বর্ণ (যেমন: খ, ঘ, ছ, ঝ ইত্যাদি) মহাপ্রাণ ধ্বনি।"
+    },
+    {
+      "id": 9,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "ধ্বনি ও বর্ণ",
+      "q": "'ক্ষ' যুক্তবর্ণটি কোন কোন বর্ণের সমন্বয়ে গঠিত?",
+      "options": [
+        "ক্ + চ",
+        "ক্ + ষ",
+        "হ্ + ম",
+        "জ্ + ঞ"
+      ],
+      "ans": 1,
+      "explain": "'ক্ষ' একটি জটিল যুক্তবর্ণ যা ক্ + ষ (ক্‌ + মূর্ধন্য-ষ) বর্ণের সমন্বয়ে গঠিত। [১২তম বিসিএস]"
+    },
+    {
+      "id": 10,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "ধ্বনি ও বর্ণ",
+      "q": "'জ্ঞ' যুক্তবর্ণটির সঠিক বিশ্লেষণ কোনটি?",
+      "options": [
+        "জ্ + ঞ",
+        "ঞ + জ",
+        "গ্ + ঞ",
+        "ক্ + ষ"
+      ],
+      "ans": 0,
+      "explain": "'জ্ঞ' যুক্তবর্ণটি বর্গীয় জ (জ্) এবং ঞ-এর সমন্বয়ে গঠিত (জ্ + ঞ)। [৪০তম বিসিএস]"
+    },
+    {
+      "id": 11,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "ধ্বনি ও বর্ণ",
+      "q": "'পূর্বাহ্ণ' শব্দে 'হ'-এর সাথে যুক্ত বর্ণটি কোনটি?",
+      "options": [
+        "দন্ত্য-ন",
+        "মূর্ধন্য-ণ",
+        "ম",
+        "ব"
+      ],
+      "ans": 1,
+      "explain": "'পূর্বাহ্ণ' শব্দে হ-এর নিচে যুক্ত বর্ণটি হলো মূর্ধন্য-ণ (হ্ + ণ)। অন্যদিকে 'অপরাহ্ন' শব্দে হ-এর পাশে যুক্ত বর্ণটি হলো দন্ত্য-ন (হ্ + ন)। [৪৪তম বিসিএস]"
+    },
+    {
+      "id": 12,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "ধ্বনি ও বর্ণ",
+      "q": "বাংলা বর্ণমালায় মাত্রাহীন বর্ণের সংখ্যা কতটি?",
+      "options": [
+        "৮টি",
+        "১০টি",
+        "৩২টি",
+        "৩৯টি"
+      ],
+      "ans": 1,
+      "explain": "বাংলা বর্ণমালায় মোট ১০টি মাত্রাহীন বর্ণ রয়েছে (৪টি স্বরবর্ণ: এ, ঐ, ও, ঔ + ৬টি ব্যঞ্জনবর্ণ: ঙ, ঞ, ং, ঃ, ঁ, ৎ)।"
+    },
+    {
+      "id": 13,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "ধ্বনি ও বর্ণ",
+      "q": "নিচের কোনটি ওষ্ঠ্য ধ্বনির উদাহরণ?",
+      "options": [
+        "ক, খ, গ, ঘ",
+        "চ, ছ, জ, ঝ",
+        "ট, ঠ, ড, ঢ",
+        "প, ফ, ব, ভ"
+      ],
+      "ans": 3,
+      "explain": "প-বর্গের বর্ণসমূহ (প, ফ, ব, ভ, ম) উচ্চারণের সময় উপর ও নিচের ঠোঁট (ওষ্ঠ) ব্যবহৃত হয়, তাই এগুলো ওষ্ঠ্য ধ্বনি।"
+    },
+    {
+      "id": 14,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "ধ্বনি ও বর্ণ",
+      "q": "স্পর্শ বর্গের ৫ম বর্ণগুলোকে কী ধরনের ধ্বনি বলা হয়?",
+      "options": [
+        "উষ্ম ধ্বনি",
+        "নাসিক্য বা অনুনাসিক ধ্বনি",
+        "অন্তস্থ ধ্বনি",
+        "তাড়নজাত ধ্বনি"
+      ],
+      "ans": 1,
+      "explain": "প্রতিটি বর্গের ৫ম বর্ণসমূহ (ঙ, ঞ, ণ, ন, ম) উচ্চারণের সময় বাতাস মুখ ছাড়াও নাক দিয়ে বের হয়, তাই এদের নাসিক্য বা অনুনাসিক ধ্বনি বলা হয়।"
+    },
+    {
+      "id": 15,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "ধ্বনি ও বর্ণ",
+      "q": "'হ্ম' যুক্তবর্ণটির সঠিক রূপ কোনটি?",
+      "options": [
+        "হ্ + ণ",
+        "হ্ + ন",
+        "হ্ + ম",
+        "ক্ + ষ"
+      ],
+      "ans": 2,
+      "explain": "'হ্ম' যুক্তবর্ণটি 'হ' এবং 'ম' বর্ণের সমন্বয়ে গঠিত (হ্ + ম)। যেমন: ব্রহ্ম, ব্রাহ্মণ, ব্রহ্মপুত্র। [২৮তম বিসিএস]"
+    },
+    {
+      "id": 16,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "ধ্বনি ও বর্ণ",
+      "q": "নিচের কোনটি ঘোষ অল্পপ্রাণ ধ্বনি?",
+      "options": [
+        "ক",
+        "খ",
+        "গ",
+        "ঘ"
+      ],
+      "ans": 2,
+      "explain": "ক-বর্গের ৩য় বর্ণ 'গ' হলো ঘোষ অল্পপ্রাণ ধ্বনি। বর্গের ৩য় ও ৪থ বর্ণ ঘোষ এবং ১ম ও ৩য় বর্ণ অল্পপ্রাণ।"
+    },
+    {
+      "id": 17,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "ধ্বনি ও বর্ণ",
+      "q": "বাংলা ব্যঞ্জনবর্ণের মধ্যে পূর্ণমাত্রা বিশিষ্ট বর্ণ কতটি?",
+      "options": [
+        "৬টি",
+        "২৬টি",
+        "৩২টি",
+        "৩৯টি"
+      ],
+      "ans": 1,
+      "explain": "বাংলা বর্ণমালায় মোট পূর্ণমাত্রার বর্ণ ৩২টি (৬টি স্বরবর্ণ + ২৬টি ব্যঞ্জনবর্ণ)।"
+    },
+    {
+      "id": 18,
+      "subject": "English Language",
+      "topic": "Classification of Nouns",
+      "q": "What type of noun is 'Beauty'?",
+      "options": [
+        "Proper Noun",
+        "Common Noun",
+        "Collective Noun",
+        "Abstract Noun"
+      ],
+      "ans": 3,
+      "explain": "'Beauty' denotes a quality that cannot be seen or touched directly, making it an Abstract Noun. [10th BCS]"
+    },
+    {
+      "id": 19,
+      "subject": "English Language",
+      "topic": "Classification of Nouns",
+      "q": "What type of noun is 'Cattle'?",
+      "options": [
+        "Material Noun",
+        "Common Noun",
+        "Collective Noun",
+        "Abstract Noun"
+      ],
+      "ans": 2,
+      "explain": "'Cattle' refers to a group or collection of domestic bovine animals spoken of as a whole, so it is a Collective Noun. [38th BCS]"
+    },
+    {
+      "id": 20,
+      "subject": "English Language",
+      "topic": "Noun Transformations",
+      "q": "In the sentence 'He is a Justice of the High Court', what type of noun is 'Justice'?",
+      "options": [
+        "Abstract Noun",
+        "Common Noun",
+        "Material Noun",
+        "Proper Noun"
+      ],
+      "ans": 1,
+      "explain": "Although 'Justice' is inherently an Abstract Noun, when preceded by an article ('a') referring to a specific judge, it transforms into a Common Noun."
+    },
+    {
+      "id": 21,
+      "subject": "English Language",
+      "topic": "Classification of Nouns",
+      "q": "Which one of the following is a Collective Noun?",
+      "options": [
+        "Girl",
+        "Library",
+        "Paper",
+        "Kindness"
+      ],
+      "ans": 1,
+      "explain": "'Library' refers to a collection of books taken together as one unit, making it a Collective Noun. 'Girl' is Common, 'Paper' is Material, and 'Kindness' is Abstract."
+    },
+    {
+      "id": 22,
+      "subject": "English Language",
+      "topic": "Countable vs. Uncountable Nouns",
+      "q": "Which one of the following words is an Uncountable Noun?",
+      "options": [
+        "Book",
+        "Furniture",
+        "Pen",
+        "Student"
+      ],
+      "ans": 1,
+      "explain": "'Furniture' is an Uncountable Noun and cannot be pluralized as 'furnitures'. To count it, partitives like 'items of furniture' are used. [13th BCS]"
+    },
+    {
+      "id": 23,
+      "subject": "English Language",
+      "topic": "Countable vs. Uncountable Nouns",
+      "q": "Choose the correct sentence:",
+      "options": [
+        "He gave me an advice.",
+        "He gave me many advices.",
+        "He gave me a piece of advice.",
+        "He gave me advices."
+      ],
+      "ans": 2,
+      "explain": "'Advice' is an uncountable noun. It cannot take the indefinite article 'an' or plural 's'. The correct countable expression is 'a piece of advice'. [22nd BCS]"
+    },
+    {
+      "id": 24,
+      "subject": "English Language",
+      "topic": "Determiners & Quantifiers",
+      "q": "Fill in the blank: 'There is ______ milk in the glass.'",
+      "options": [
+        "a few",
+        "few",
+        "a little",
+        "many"
+      ],
+      "ans": 2,
+      "explain": "'Milk' is an uncountable noun. To express a positive small quantity of an uncountable noun, 'a little' is used. [36th BCS]"
+    },
+    {
+      "id": 25,
+      "subject": "English Language",
+      "topic": "Determiners & Quantifiers",
+      "q": "Fill in the blank: 'He has ______ interest in music.' (meaning almost no interest)",
+      "options": [
+        "little",
+        "a little",
+        "few",
+        "a few"
+      ],
+      "ans": 0,
+      "explain": "'Interest' is an uncountable noun. 'Little' (without 'a') expresses a negative sense meaning 'almost no' quantity or degree. [43rd BCS]"
+    },
+    {
+      "id": 26,
+      "subject": "English Language",
+      "topic": "Classification of Nouns",
+      "q": "What type of noun is 'Discipline'?",
+      "options": [
+        "Proper Noun",
+        "Common Noun",
+        "Collective Noun",
+        "Abstract Noun"
+      ],
+      "ans": 3,
+      "explain": "'Discipline' denotes a state, quality, or practice of training, which cannot be physically touched, making it an Abstract Noun. [44th BCS]"
+    },
+    {
+      "id": 27,
+      "subject": "English Language",
+      "topic": "Classification of Nouns",
+      "q": "What type of noun is 'Class'?",
+      "options": [
+        "Proper Noun",
+        "Common Noun",
+        "Collective Noun",
+        "Material Noun"
+      ],
+      "ans": 2,
+      "explain": "'Class' refers to a collection or group of students, making it a Collective Noun. [16th BCS]"
+    },
+    {
+      "id": 28,
+      "subject": "English Language",
+      "topic": "Noun Transformations",
+      "q": "In the sentence 'The water of this river is pure', what type of noun does 'water' function as?",
+      "options": [
+        "Material Noun",
+        "Common Noun",
+        "Abstract Noun",
+        "Proper Noun"
+      ],
+      "ans": 1,
+      "explain": "Normally 'water' is a Material Noun, but when specified with 'The' and modified by an 'of' phrase ('The water of this river'), it functions as a Common Noun."
+    },
+    {
+      "id": 29,
+      "subject": "English Language",
+      "topic": "Countable vs. Uncountable Nouns",
+      "q": "Which of the following sentences uses the correct form of partitive for an uncountable noun?",
+      "options": [
+        "I read two poetries yesterday.",
+        "I read two pieces of poetry yesterday.",
+        "I read two poetry yesterday.",
+        "I read two poetries items yesterday."
+      ],
+      "ans": 1,
+      "explain": "'Poetry' is uncountable. To express plural countability, we use 'pieces of poetry' or count individual 'poems'."
+    },
+    {
+      "id": 30,
+      "subject": "English Language",
+      "topic": "Determiners & Quantifiers",
+      "q": "Fill in the blank: '______ books were left on the shelf.' (expressing a small positive number of countable items)",
+      "options": [
+        "A little",
+        "Little",
+        "A few",
+        "Much"
+      ],
+      "ans": 2,
+      "explain": "'Books' is a countable plural noun. 'A few' is used with countable plural nouns to indicate a small positive quantity."
+    },
+    {
+      "id": 31,
+      "subject": "English Language",
+      "topic": "Determiners & Quantifiers",
+      "q": "Identify the correct usage in the sentence: 'Many a ______ passed without any news.'",
+      "options": [
+        "day have",
+        "day has",
+        "days have",
+        "days has"
+      ],
+      "ans": 1,
+      "explain": "The structure 'Many a' is followed by a singular countable noun and a singular verb ('Many a day has passed')."
+    },
+    {
+      "id": 32,
+      "subject": "English Language",
+      "topic": "Vocabulary Stories (Day 1)",
+      "q": "What is the synonym of the word 'Indolent' as featured in the story 'The Ant and the Grasshopper'?",
+      "options": [
+        "Industrious",
+        "Diligent",
+        "Lazy",
+        "Energetic"
+      ],
+      "ans": 2,
+      "explain": "In the Day 1 Vocabulary Story, 'indolent' describes the lazy grasshopper who avoids work. Synonym: Lazy / Slothful."
+    },
+    {
+      "id": 33,
+      "subject": "English Language",
+      "topic": "Vocabulary Stories (Day 1)",
+      "q": "What is the antonym of the word 'Industrious'?",
+      "options": [
+        "Diligent",
+        "Hardworking",
+        "Slothful",
+        "Assiduous"
+      ],
+      "ans": 2,
+      "explain": "In the story, the ant is described as 'industrious' (hardworking, diligent). Its antonym is 'slothful' or 'lazy'."
+    },
+    {
+      "id": 34,
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "topic": "প্রাচীন বাংলার ভৌগোলিক জনপদ",
+      "q": "প্রাচীন 'পুণ্ড্রনগর' কোথায় অবস্থিত ছিল?",
+      "options": [
+        "ময়নামতি (কুমিল্লা)",
+        "মহাস্থানগড় (বগুড়া)",
+        "পাহাড়পুর (নওগাঁ)",
+        "ওয়ারী-বটেশ্বর (নরসিংদী)"
+      ],
+      "ans": 1,
+      "explain": "প্রাচীন বাংলার সবচেয়ে প্রাচীন নগর কেন্দ্র 'পুণ্ড্রনগর' বগুড়া জেলার মহাস্থানগড়ে অবস্থিত ছিল। এখানে বাংলাদেশের প্রাচীনতম ব্রাহ্মী শিলালিপি পাওয়া গেছে। [১০ম বিসিএস, ৪১তম বিসিএস]"
+    },
+    {
+      "id": 35,
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "topic": "প্রাচীন বাংলার ভৌগোলিক জনপদ",
+      "q": "'বঙ্গ' শব্দটির প্রথম উল্লেখ পাওয়া যায় কোন প্রাচীন গ্রন্থে?",
+      "options": [
+        "অর্থশাস্ত্র",
+        "ঐতরেয় আরণ্যক",
+        "রামচরিত",
+        "আইন-ই-আকবরী"
+      ],
+      "ans": 1,
+      "explain": "'বঙ্গ' জনপদ ও শব্দটির প্রথম সাহিত্যিক উল্লেখ পাওয়া যায় বৈদিক ঋগ্বেদের 'ঐতরেয় আরণ্যক' গ্রন্থে।"
+    },
+    {
+      "id": 36,
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "topic": "প্রাচীন বাংলার ভৌগোলিক জনপদ",
+      "q": "প্রাচীনকালে 'হরিকেল' বলতে কোন অঞ্চলকে বোঝানো হতো?",
+      "options": [
+        "রাজশাহী ও পাবনা",
+        "বগুড়া ও দিনাজপুর",
+        "সিলেট ও চট্টগ্রাম",
+        "কুমিল্লা ও নোয়াখালী"
+      ],
+      "ans": 2,
+      "explain": "৭ম শতকের লেখকদের মতে, প্রাচীন 'হরিকেল' জনপদটি পূর্ব ভারতের সীমান্ত এলাকা সিলেট থেকে চট্টগ্রাম পর্যন্ত বিস্তৃত ছিল। [১৪তম বিসিএস]"
+    },
+    {
+      "id": 37,
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "topic": "প্রাচীন বাংলার ভৌগোলিক জনপদ",
+      "q": "প্রাচীন বাংলার কোন জনপদটি মেঘনা নদীর পূর্বকূলে (বর্তমান কুমিল্লা ও নোয়াখালী অঞ্চল) অবস্থিত ছিল?",
+      "options": [
+        "পুণ্ড্র",
+        "গৌড়",
+        "সমতট",
+        "বরেন্দ্র"
+      ],
+      "ans": 2,
+      "explain": "মেঘনা নদীর পূর্বতীরবর্তী আর্দ্র নিম্নভূমি অর্থাৎ বর্তমান কুমিল্লা ও নোয়াখালী অঞ্চল প্রাচীনকালে 'সমতট' জনপদের অন্তর্ভুক্ত ছিল। [২৪তম বিসিএস, ৩৮তম বিসিএস]"
+    },
+    {
+      "id": 38,
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "topic": "প্রাচীন রাজবংশ ও প্রধান শাসকগণ",
+      "q": "বাংলার প্রথম স্বাধীন নরপতি বা গৌড়রাজ কে ছিলেন?",
+      "options": [
+        "গোপাল",
+        "ধর্মপাল",
+        "রাজা শশাঙ্ক",
+        "লক্ষ্মণ সেন"
+      ],
+      "ans": 2,
+      "explain": "৭ম শতকে রাজা শশাঙ্ক স্বাধীন গৌড় রাজ্য প্রতিষ্ঠা করেন। তিনি বাংলার ইতিহাসে প্রথম স্বাধীন নরপতি বা গৌড়রাজ হিসেবে পরিচিত। তাঁর রাজধানী ছিল কর্ণসুবর্ণ। [২৭তম বিসিএস, ৪৩তম বিসিএস]"
+    },
+    {
+      "id": 39,
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "topic": "প্রাচীন রাজবংশ ও প্রধান শাসকগণ",
+      "q": "পাল রাজবংশের প্রতিষ্ঠাতা কে ছিলেন?",
+      "options": [
+        "ধর্মপাল",
+        "গোপাল",
+        "দেবপাল",
+        "মহীপাল"
+      ],
+      "ans": 1,
+      "explain": "অরাজকতা ও মাৎস্যন্যায়ের অবসান ঘটিয়ে ৭ ৫০ খ্রিষ্টাব্দে প্রজাগণ ও সামন্তদের দ্বারা নির্বাচিত হয়ে গোপাল পাল রাজবংশ প্রতিষ্ঠা করেন। [১১তম বিসিএস, ৩৫তম বিসিএস]"
+    },
+    {
+      "id": 40,
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "topic": "প্রাচীন রাজবংশ ও প্রধান শাসকগণ",
+      "q": "নওগাঁ জেলার পাহাড়পুরে অবস্থিত ঐতিহাসিক 'সোমপুর মহাবিহার' কে প্রতিষ্ঠা করেন?",
+      "options": [
+        "রাজা শশাঙ্ক",
+        "পাল রাজা ধর্মপাল",
+        "দেবপাল",
+        "বিজয় সেন"
+      ],
+      "ans": 1,
+      "explain": "পাল বংশের শ্রেষ্ঠ রাজা ধর্মপাল নওগাঁর পাহাড়পুরে ইউনেস্কো স্বীকৃত বিখ্যাত 'সোমপুর মহাবিহার' প্রতিষ্ঠা করেন। [৩৯তম বিসিএস]"
+    },
+    {
+      "id": 41,
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "topic": "প্রাচীন রাজবংশ ও প্রধান শাসকগণ",
+      "q": "পাল রাজা দ্বিতীয় মহীপালের রাজত্বকালে কৈবর্ত বিদ্রোহের নেতা কে ছিলেন?",
+      "options": [
+        "সন্ধ্যাকর নন্দী",
+        "দিব্যক",
+        "রামপাল",
+        "সামন্ত সেন"
+      ],
+      "ans": 1,
+      "explain": "একাদশ শতকে দ্বিতীয় মহীপালের সময়ে বরেন্দ্রী অঞ্চলে কৈবর্ত সম্প্রদায়ের নেতা দিব্যকের (বা দিব্য) নেতৃত্বে সফল কৈবর্ত বিদ্রোহ সংঘটিত হয়।"
+    },
+    {
+      "id": 42,
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "topic": "প্রাচীন রাজবংশ ও প্রধান শাসকগণ",
+      "q": "সেন বংশের শেষ শক্তিশালী রাজা কে ছিলেন, যাঁর রাজত্বকালে ১২০৪ সালে ইখতিয়ার উদ্দিন মুহম্মদ বখতিয়ার খলজী নদিয়া দখল করেন?",
+      "options": [
+        "সামন্ত সেন",
+        "বিজয় সেন",
+        "বল্লাল সেন",
+        "লক্ষণ সেন"
+      ],
+      "ans": 3,
+      "explain": "সেন বংশের শেষ রাজা ছিলেন লক্ষণ সেন। ১২০৪ খ্রিষ্টাব্দে তুর্কি বীর বখতিয়ার খলজী মাত্র ১৭ জন অশ্বারোহী সৈন্য নিয়ে নদিয়া আক্রমণ করলে লক্ষণ সেন পূর্ববঙ্গে পালিয়ে যান। [১৮তম বিসিএস]"
+    },
+    {
+      "id": 43,
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "topic": "প্রাচীন রাজবংশ ও প্রধান শাসকগণ",
+      "q": "'দানসাগর' ও 'অদ্ভুতসাগর' গ্রন্থদ্বয় কে রচনা করেন এবং কৌলিন্য প্রথা প্রবর্তন করেন?",
+      "options": [
+        "লক্ষণ সেন",
+        "বল্লাল সেন",
+        "বিজয় সেন",
+        "হেমন্ত সেন"
+      ],
+      "ans": 1,
+      "explain": "সেন রাজা বল্লাল সেন হিন্দু সমাজে 'কৌলিন্য প্রথা' চালু করেন এবং বিখ্যাত গ্রন্থ 'দানসাগর' ও 'অদ্ভুতসাগর' (অসমাপ্ত) রচনা করেন।"
+    },
+    {
+      "id": 44,
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "topic": "প্রাচীন প্রত্নতাত্ত্বিক নিদর্শনাদি",
+      "q": "নরসিংদী জেলার বেলাবো উপজেলায় অবস্থিত প্রায় ২৫০০ বছরের প্রাচীন নগর সভ্যতা ও বাণিজ্যিক কেন্দ্র কোনটি?",
+      "options": [
+        "মহাস্থানগড়",
+        "ওয়ারী-বটেশ্বর",
+        "শালবন বিহার",
+        "পাহাড়পুর"
+      ],
+      "ans": 1,
+      "explain": "নরসিংদী জেলার বেলাবো উপজেলায় অবস্থিত 'ওয়ারী-বটেশ্বর' খ্রিস্টপূর্ব ৪৫০ অব্দের (প্রায় ২৫০০ বছর প্রাচীন) প্রাচীন নগর সভ্যতা ও সমৃদ্ধ কাস্পিয়া সমুদ্র বাণিজ্য কেন্দ্র। [৩৭তম বিসিএস]"
+    },
+    {
+      "id": 45,
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "topic": "প্রাচীন প্রত্নতাত্ত্বিক নিদর্শনাদি",
+      "q": "চীনা পরিব্রাজক হিউয়েন সাং 'পো-শি-পো' নামে অভিহিত করেছিলেন বগুড়া জেলার কোন প্রাচীন প্রত্নস্থলকে?",
+      "options": [
+        "শালবন বিহার",
+        "ভাসু বিহার",
+        "সোমপুর মহাবিহার",
+        "জগদ্দল বিহার"
+      ],
+      "ans": 1,
+      "explain": "বগুড়া জেলার মহাস্থানগড় থেকে ৬ কিমি উত্তর-পশ্চিমে অবস্থিত 'ভাসু বিহার'-কে চীনা পরিব্রাজক হিউয়েন সাং তাঁর ভ্রমণবৃত্তান্তে 'পো-শি-পো' (Po-Shi-Po) নামে উল্লেখ করেন।"
+    },
+    {
+      "id": 46,
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "topic": "প্রাচীন প্রত্নতাত্ত্বিক নিদর্শনাদি",
+      "q": "বিখ্যাত 'শালবন বিহার' বাংলাদেশের কোন জেলায় অবস্থিত?",
+      "options": [
+        "নওগাঁ",
+        "বগুড়া",
+        "কুমিল্লা",
+        "দিনাজপুর"
+      ],
+      "ans": 2,
+      "explain": "শালবন বিহার কুমিল্লা জেলার ময়নামতিতে লালমাই পাহাড়ের মধ্যভাগে অবস্থিত একটি ঐতিহাসিক প্রত্নতাত্ত্বিক নিদর্শন। [৩০তম বিসিএস]"
+    },
+    {
+      "id": 47,
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "topic": "প্রাচীন বাংলার ভৌগোলিক জনপদ",
+      "q": "প্রাচীন বরেন্দ্র জনপদটি কোন কোন অঞ্চল নিয়ে গঠিত ছিল?",
+      "options": [
+        "বরিশাল ও পটুয়াখালী",
+        "রাজশাহী, বগুড়া ও দিনাজপুর",
+        "সিলেট ও চট্টগ্রাম",
+        "ঢাকা ও ফরিদপুর"
+      ],
+      "ans": 1,
+      "explain": "উত্তরবঙ্গের গঙ্গা ও করতোয়া নদীর মধ্যবর্তী উত্তর-পশ্চিমাঞ্চল অর্থাৎ রাজশাহী, বগুড়া, পাবনা, দিনাজপুর ও রংপুরের একাংশ প্রাচীন বরেন্দ্র জনপদের অংশ ছিল।"
+    },
+    {
+      "id": 48,
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "topic": "প্রাচীন রাজবংশ ও প্রধান শাসকগণ",
+      "q": "পাল রাজাদের ঐতিহাসিক স্মৃতিবিজড়িত 'রামচরিত' কাব্যের রচয়িতা কে?",
+      "options": [
+        "কালিদাস",
+        "সন্ধ্যাকর নন্দী",
+        "জয়দেব",
+        "ধড়ী"
+      ],
+      "ans": 1,
+      "explain": "পাল রাজা রামপালের সভাকবি সন্ধ্যাকর নন্দী সংস্কৃত ভাষায় 'রামচরিত' কাব্য রচনা করেন, যাতে রামপালের বরেন্দ্রী উদ্ধার ও কৈবর্ত যুদ্ধের বিবরণ রয়েছে।"
+    },
+    {
+      "id": 49,
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "topic": "প্রাচীন বাংলার ভৌগোলিক জনপদ",
+      "q": "প্রাচীন 'চন্দ্রদ্বীপ' জনপদের বর্তমান নাম কোনটি?",
+      "options": [
+        "নোয়াখালী",
+        "বরিশাল",
+        "ময়মনসিংহ",
+        "যশোর"
+      ],
+      "ans": 1,
+      "explain": "প্রাচীন 'চন্দ্রদ্বীপ' জনপদটি বর্তমান বরিশাল, পটুয়াখালী ও সংলগ্ন উপকূলীয় অঞ্চল নিয়ে গঠিত ছিল।"
+    },
+    {
+      "id": 50,
+      "subject": "বাংলাদেশ বিষয়াবলি",
+      "topic": "প্রাচীন রাজবংশ ও প্রধান শাসকগণ",
+      "q": "গুপ্ত বংশের কোন প্রাচীন শাসককে তাঁর সামরিক বিজয়ের জন্য 'ভারতের নেপোলিয়ন' বলা হতো?",
+      "options": [
+        "চন্দ্রগুপ্ত মৌর্য",
+        "প্রথম চন্দ্রগুপ্ত",
+        "সমুদ্রগুপ্ত",
+        "স্কন্দগুপ্ত"
+      ],
+      "ans": 2,
+      "explain": "গুপ্ত রাজবংশের অন্যতম পরাক্রমশালী সম্রাট সমুদ্রগুপ্তকে ঐতিহাসিক ভি. এ. স্মিথ (V. A. Smith) তাঁর অসামান্য সামরিক বিজয়ের কারণে 'ভারতের নেপোলিয়ন' বলে অভিহিত করেছেন।"
+    }
+  ]
+}
