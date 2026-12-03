@@ -42,6 +42,72 @@
     status: 'scheduled',
     isCombined: true
   },
+  {
+    examId: 'bcseb90d-day-02',
+    title: 'পরীক্ষা ০২: BCSpark ৯০ দিনের বিসিএস প্রিলিমিনারি প্রস্তুতি কোর্স — Day 02 (Night Evaluation Test)',
+    scheduledDateTime: '2026-12-05T20:00:00+06:00',
+    questions: 50,
+    marks: 50,
+    description: 'BCSpark ৯০ দিনের বিসিএস প্রিলিমিনারি প্রস্তুতি কোর্স — Day 02 (Night Evaluation Test)',
+    route: '/question-bank/BCSEB90D/day-02-bcs-exam',
+    status: 'scheduled',
+    isCombined: true
+  },
+  {
+    examId: 'bcseb90d-day-03',
+    title: 'পরীক্ষা ০৩: BCSpark ৯০ দিনের বিসিএস প্রিলিমিনারি প্রস্তুতি কোর্স — Day 03 (Night Evaluation Test)',
+    scheduledDateTime: '2026-12-06T20:00:00+06:00',
+    questions: 50,
+    marks: 50,
+    description: 'BCSpark ৯০ দিনের বিসিএস প্রিলিমিনারি প্রস্তুতি কোর্স — Day 03 (Night Evaluation Test)',
+    route: '/question-bank/BCSEB90D/day-03-bcs-exam',
+    status: 'scheduled',
+    isCombined: true
+  },
+  {
+    examId: 'bcseb90d-day-04',
+    title: 'পরীক্ষা ০৪: BCSpark ৯০ দিনের বিসিএস প্রিলিমিনারি প্রস্তুতি কোর্স — Day 04 (Night Evaluation Test)',
+    scheduledDateTime: '2026-12-07T20:00:00+06:00',
+    questions: 50,
+    marks: 50,
+    description: 'BCSpark ৯০ দিনের বিসিএস প্রিলিমিনারি প্রস্তুতি কোর্স — Day 04 (Night Evaluation Test)',
+    route: '/question-bank/BCSEB90D/day-04-bcs-exam',
+    status: 'scheduled',
+    isCombined: true
+  },
+  {
+    examId: 'bcseb90d-day-05',
+    title: 'পরীক্ষা ০৫: BCSpark ৯০ দিনের বিসিএস প্রিলিমিনারি প্রস্তুতি কোর্স — Day 05 (Night Evaluation Test)',
+    scheduledDateTime: '2026-12-08T20:00:00+06:00',
+    questions: 50,
+    marks: 50,
+    description: 'BCSpark ৯০ দিনের বিসিএস প্রিলিমিনারি প্রস্তুতি কোর্স — Day 05 (Night Evaluation Test)',
+    route: '/question-bank/BCSEB90D/day-05-bcs-exam',
+    status: 'scheduled',
+    isCombined: true
+  },
+  {
+    examId: 'bcseb90d-day-06',
+    title: 'পরীক্ষা ০৬: BCSpark ৯০ দিনের বিসিএস প্রিলিমিনারি প্রস্তুতি কোর্স — Day 06 (Night Evaluation Test)',
+    scheduledDateTime: '2026-12-09T20:00:00+06:00',
+    questions: 50,
+    marks: 50,
+    description: 'BCSpark ৯০ দিনের বিসিএস প্রিলিমিনারি প্রস্তুতি কোর্স — Day 06 (Night Evaluation Test)',
+    route: '/question-bank/BCSEB90D/day-06-bcs-exam',
+    status: 'scheduled',
+    isCombined: true
+  },
+  {
+    examId: 'bcseb90d-day-07',
+    title: 'পরীক্ষা ০৭: BCSpark ৯০ দিনের বিসিএস প্রিলিমিনারি প্রস্তুতি কোর্স — Week 01 Grand Model Test (Day 07)',
+    scheduledDateTime: '2026-12-10T20:00:00+06:00',
+    questions: 100,
+    marks: 100,
+    description: 'BCSpark ৯০ দিনের বিসিএস প্রিলিমিনারি প্রস্তুতি কোর্স — Week 01 Grand Model Test (Day 07)',
+    route: '/question-bank/BCSEB90D/day-07-bcs-exam',
+    status: 'scheduled',
+    isCombined: true
+  },
 
   // ####################Courses Exam######################
     {

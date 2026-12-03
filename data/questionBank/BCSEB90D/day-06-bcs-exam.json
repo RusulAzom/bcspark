@@ -1,0 +1,710 @@
+{
+  "examInfo": {
+    "examName": "BCSpark ৯০ দিনের বিসিএস প্রিলিমিনারি প্রস্তুতি কোর্স — Day 06 (Night Evaluation Test)",
+    "examType": "daily_evaluation",
+    "totalMarks": "50",
+    "totalQuestions": 50
+  },
+  "questions": [
+    {
+      "id": 1,
+      "subject": "English Language",
+      "topic": "Classification of Verbs",
+      "q": "In the sentence 'He ran a race', what kind of verb is 'ran'?",
+      "options": [
+        "Intransitive verb",
+        "Transitive verb",
+        "Linking verb",
+        "Non-finite verb"
+      ],
+      "ans": 1,
+      "explain": "In 'He ran a race', 'ran' takes a Cognate Object ('race' which is derived from the same root meaning as the verb), making it a Transitive verb. [38th BCS]"
+    },
+    {
+      "id": 2,
+      "subject": "English Language",
+      "topic": "Classification of Verbs",
+      "q": "In the sentence 'The baby sleeps', what kind of verb is 'sleeps'?",
+      "options": [
+        "Transitive verb",
+        "Intransitive verb",
+        "Factitive verb",
+        "Causative verb"
+      ],
+      "ans": 1,
+      "explain": "'Sleep' does not require a direct object to complete its meaning, so it is an Intransitive verb. Verbs of state or motion (sleep, fly, go, sit) are generally Intransitive. [40th BCS]"
+    },
+    {
+      "id": 3,
+      "subject": "English Language",
+      "topic": "Classification of Verbs",
+      "q": "In the sentence 'We made him captain', what type of object is 'captain'?",
+      "options": [
+        "Cognate Object",
+        "Factitive Object",
+        "Direct Object",
+        "Indirect Object"
+      ],
+      "ans": 1,
+      "explain": "A Factitive Object (or object complement) is added to a transitive verb to complete the sense left incomplete by the direct object ('him'). [41st BCS]"
+    },
+    {
+      "id": 4,
+      "subject": "English Language",
+      "topic": "Non-finite Verbs",
+      "q": "In 'A rolling stone gathers no moss', what is 'rolling'?",
+      "options": [
+        "Gerund",
+        "Present Participle",
+        "Verbal Noun",
+        "Infinitive"
+      ],
+      "ans": 1,
+      "explain": "'Rolling' modifies the noun 'stone' and functions as an adjective while expressing action (Verb + ing = Adjective), so it is a Present Participle. [37th BCS]"
+    },
+    {
+      "id": 5,
+      "subject": "English Language",
+      "topic": "Non-finite Verbs",
+      "q": "Choose the correct form to complete the sentence: 'Would you mind ______ the door?'",
+      "options": [
+        "to open",
+        "open",
+        "opening",
+        "opened"
+      ],
+      "ans": 2,
+      "explain": "Phrases like 'Would you mind', 'cannot help', 'look forward to', and prepositions are followed by a Gerund (Verb + ing). [35th BCS]"
+    },
+    {
+      "id": 6,
+      "subject": "English Language",
+      "topic": "Non-finite Verbs",
+      "q": "Which of the following sentences contains a Gerund?",
+      "options": [
+        "Reading is his favorite hobby.",
+        "I saw a sleeping dog.",
+        "The boy came running.",
+        "The barking dog seldom bites."
+      ],
+      "ans": 0,
+      "explain": "In 'Reading is his favorite hobby', 'Reading' acts as the subject of the sentence (Verb + ing = Noun), so it is a Gerund. In the other options, the -ing forms act as Participles (adjectives)."
+    },
+    {
+      "id": 7,
+      "subject": "English Language",
+      "topic": "Non-finite Verbs",
+      "q": "Choose the correct sentence featuring a Bare Infinitive:",
+      "options": [
+        "Let him to go.",
+        "Let him go.",
+        "Let him going.",
+        "Let him gone."
+      ],
+      "ans": 1,
+      "explain": "After causative and permission verbs like 'let', 'make', 'bid', 'see', 'hear', the infinitive without 'to' (Bare Infinitive) is used. [43rd BCS]"
+    },
+    {
+      "id": 8,
+      "subject": "English Language",
+      "topic": "Special Verbs (Linking Verbs)",
+      "q": "In 'Honey tastes sweet', what kind of verb is 'tastes'?",
+      "options": [
+        "Transitive verb",
+        "Linking verb",
+        "Causative verb",
+        "Intransitive verb"
+      ],
+      "ans": 1,
+      "explain": "'Tastes' links the subject 'Honey' to the subject complement adjective 'sweet' without expressing physical action, making it a Linking (Copulative) verb. [36th BCS]"
+    },
+    {
+      "id": 9,
+      "subject": "English Language",
+      "topic": "Special Verbs (Linking Verbs)",
+      "q": "Which word correctly completes the sentence: 'The flower smells ______.'?",
+      "options": [
+        "sweetly",
+        "sweet",
+        "sweeter",
+        "sweetness"
+      ],
+      "ans": 1,
+      "explain": "Linking verbs (smell, taste, look, feel, sound, seem) must be followed by an Adjective ('sweet'), not an Adverb ('sweetly')."
+    },
+    {
+      "id": 10,
+      "subject": "English Language",
+      "topic": "Special Verbs (Causative Verbs)",
+      "q": "Fill in the blank: 'I got the work ______ by him.'",
+      "options": [
+        "do",
+        "done",
+        "to do",
+        "doing"
+      ],
+      "ans": 1,
+      "explain": "The causative pattern for 'Get/Have + Object (Thing)' takes a Past Participle (v3): 'got + the work (thing) + done (v3)'. [42nd BCS]"
+    },
+    {
+      "id": 11,
+      "subject": "English Language",
+      "topic": "Special Verbs (Causative Verbs)",
+      "q": "Choose the correct causative sentence construction:",
+      "options": [
+        "He made me to cry.",
+        "He made me crying.",
+        "He made me cry.",
+        "He made me cried."
+      ],
+      "ans": 2,
+      "explain": "The causative verb 'Make' when followed by a person takes a bare infinitive (v1 base form): 'Make + Person + Verb (base form)'."
+    },
+    {
+      "id": 12,
+      "subject": "English Language",
+      "topic": "Modal Auxiliaries",
+      "q": "Which verb form must immediately follow a Modal Auxiliary (e.g. can, must, should)?",
+      "options": [
+        "Present Participle (v-ing)",
+        "Base form of the verb (v1)",
+        "Past Participle (v3)",
+        "Infinitive with 'to'"
+      ],
+      "ans": 1,
+      "explain": "Modal auxiliary verbs (can, could, may, might, shall, should, will, would, must) are followed directly by the base form (v1) of the principal verb."
+    },
+    {
+      "id": 13,
+      "subject": "English Language",
+      "topic": "Classification of Verbs",
+      "q": "In the sentence 'Strike the iron while it is hot', what type of verb is 'strike'?",
+      "options": [
+        "Transitive verb",
+        "Intransitive verb",
+        "Linking verb",
+        "Auxiliary verb"
+      ],
+      "ans": 0,
+      "explain": "'Strike' takes the direct object 'the iron' (Strike what? → the iron), so it is a Transitive verb."
+    },
+    {
+      "id": 14,
+      "subject": "English Language",
+      "topic": "Non-finite Verbs",
+      "q": "In 'I saw a dancing bear', what is 'dancing'?",
+      "options": [
+        "Gerund",
+        "Present Participle",
+        "Verbal Noun",
+        "Infinitive"
+      ],
+      "ans": 1,
+      "explain": "'Dancing' modifies the noun 'bear' (expressing state/action as an adjective), making it a Present Participle."
+    },
+    {
+      "id": 15,
+      "subject": "English Language",
+      "topic": "Vocabulary Stories (Day 6)",
+      "q": "What is the synonym of the word 'Integrity' as featured in the Day 6 story 'The Honest Woodcutter'?",
+      "options": [
+        "Dishonesty",
+        "Honesty & Uprightness",
+        "Deceit",
+        "Arrogance"
+      ],
+      "ans": 1,
+      "explain": "In the Day 6 Vocabulary Story, 'integrity' refers to the woodcutter's moral uprightness and honesty when offered golden and silver axes. Synonym: Honesty, Uprightness, Probity."
+    },
+    {
+      "id": 16,
+      "subject": "English Language",
+      "topic": "Vocabulary Stories (Day 6)",
+      "q": "What is the antonym of the word 'Despair'?",
+      "options": [
+        "Melancholy",
+        "Gloom",
+        "Hope",
+        "Distress"
+      ],
+      "ans": 2,
+      "explain": "In the story, when the woodcutter dropped his axe, he sank into 'despair' (hopelessness). The antonym of despair is 'hope' or 'optimism'."
+    },
+    {
+      "id": 17,
+      "subject": "কম্পিউটার ও তথ্য প্রযুক্তি",
+      "topic": "কম্পিউটার নেটওয়ার্কের শ্রেণিবিভাগ",
+      "q": "Bluetooth কিসের উদাহরণ?",
+      "options": [
+        "LAN (Local Area Network)",
+        "MAN (Metropolitan Area Network)",
+        "PAN (Personal Area Network)",
+        "WAN (Wide Area Network)"
+      ],
+      "ans": 2,
+      "explain": "ব্লুটুথ (Bluetooth) ১০ মিটারের মধ্যে ক্ষুদ্র পরিসরে ডেটা আদান-প্রদানের জন্য ব্যবহৃত PAN (Personal Area Network)-এর একটি উদাহরণ। [৪১তম বিসিএস]"
+    },
+    {
+      "id": 18,
+      "subject": "কম্পিউটার ও তথ্য প্রযুক্তি",
+      "topic": "নেটওয়ার্ক টপোলজি",
+      "q": "কোন নেটওয়ার্ক টপোলজিতে একটি কেন্দ্রীয় কম্পিউটিং ডিভাইস বা হাব (Hub) / সুইচ (Switch) ব্যবহার করা হয়?",
+      "options": [
+        "বাস টপোলজি",
+        "স্টার টপোলজি",
+        "রিং টপোলজি",
+        "মেশ টপোলজি"
+      ],
+      "ans": 1,
+      "explain": "স্টার (Star) টপোলজিতে একটি কেন্দ্রীয় নিয়ন্ত্রণকারী ডিভাইস যেমন হাব বা সুইচের সাথে নেটওয়ার্কের সকল কম্পিউটার যুক্ত থাকে। [৩৮তম বিসিএস]"
+    },
+    {
+      "id": 19,
+      "subject": "কম্পিউটার ও তথ্য প্রযুক্তি",
+      "topic": "নেটওয়ার্ক টপোলজি",
+      "q": "N সংখ্যক কম্পিউটারকে Mesh টপোলজিতে সরাসরি সংযুক্ত করতে কতটি সংযোগ লিঙ্কের (Links) প্রয়োজন?",
+      "options": [
+        "N - 1",
+        "N(N - 1)",
+        "N(N - 1) / 2",
+        "N / 2"
+      ],
+      "ans": 2,
+      "explain": "মেশ টপোলজিতে প্রতিটি নোড অন্য সব নোডের সাথে ডেডিকেটেড ক্যাবল দিয়ে যুক্ত থাকে। N সংখ্যক ডিভাইসের ক্ষেত্রে সর্বমোট N(N-1)/2 সংখ্যক ফিজিক্যাল লিঙ্ক প্রয়োজন।"
+    },
+    {
+      "id": 20,
+      "subject": "কম্পিউটার ও তথ্য প্রযুক্তি",
+      "topic": "ইন্টারনেট ও আইপি অ্যাড্রেস",
+      "q": "IPv4 (Internet Protocol Version 4) অ্যাড্রেসের আকার কত বিট?",
+      "options": [
+        "১৬ বিট",
+        "৩২ বিট",
+        "৬৪ বিট",
+        "১২৮ বিট"
+      ],
+      "ans": 1,
+      "explain": "IPv4 অ্যাড্রেস ৩২ বিটের (৪ বাইট) হয়, যা ডট (.) দিয়ে ৪টি অকটেটে বিভক্ত করে লেখা হয় (যেমন: 192.168.1.1)। [৪৩তম বিসিএস]"
+    },
+    {
+      "id": 21,
+      "subject": "কম্পিউটার ও তথ্য প্রযুক্তি",
+      "topic": "ইন্টারনেট ও আইপি অ্যাড্রেস",
+      "q": "IPv6 অ্যাড্রেস সর্বমোট কত বিটের হয়ে থাকে?",
+      "options": [
+        "৩২ বিট",
+        "৬৪ বিট",
+        "১২৮ বিট",
+        "২৫৬ বিট"
+      ],
+      "ans": 2,
+      "explain": "IPv6 অ্যাড্রেস ১২৮ বিটের (১৬ বাইট) হয়। এটি হেক্সাডেসিমেল সংখ্যায় কোলন (:) দিয়ে ৮টি গ্রুপে লেখা হয়।"
+    },
+    {
+      "id": 22,
+      "subject": "কম্পিউটার ও তথ্য প্রযুক্তি",
+      "topic": "ক্লাউড কম্পিউটিং",
+      "q": "Google Drive, Gmail এবং Dropbox ক্লাউড কম্পিউটিংয়ের কোন সেবা মডেলের (Service Model) অন্তর্ভুক্ত?",
+      "options": [
+        "IaaS (Infrastructure as a Service)",
+        "PaaS (Platform as a Service)",
+        "SaaS (Software as a Service)",
+        "DaaS (Data as a Service)"
+      ],
+      "ans": 2,
+      "explain": "Google Drive, Gmail এবং Dropbox হলো সরাসরি ব্যবহারযোগ্য ওয়েব অ্যাপ্লিকেশন, যা SaaS (Software as a Service) মডেলের অন্তর্ভুক্ত। [৪০তম বিসিএস]"
+    },
+    {
+      "id": 23,
+      "subject": "কম্পিউটার ও তথ্য প্রযুক্তি",
+      "topic": "মোবাইল নেটওয়ার্কের প্রজন্ম",
+      "q": "4G প্রযুক্তির মূল নেটওয়ার্ক আর্কিটেকচার কোনটি?",
+      "options": [
+        "Circuit Switched Network",
+        "All-IP Network (LTE)",
+        "FDMA Network",
+        "Analog Voice Network"
+      ],
+      "ans": 1,
+      "explain": "৪র্থ প্রজন্মের (4G) মোবাইল নেটওয়ার্কের মূল বৈশিষ্ট্য হলো সম্পূর্ণ IP ভিত্তিক নেটওয়ার্ক (All-IP Network) এবং LTE (Long Term Evolution) প্রযুক্তি। [৪৪তম বিসিএস]"
+    },
+    {
+      "id": 24,
+      "subject": "কম্পিউটার ও তথ্য প্রযুক্তি",
+      "topic": "ই-কমার্স",
+      "q": "Bikroy.com বা ই-বে (eBay) কোন ধরনের ই-কমার্স মডেলের সেরা উদাহরণ?",
+      "options": [
+        "B2C (Business to Consumer)",
+        "B2B (Business to Business)",
+        "C2C (Consumer to Consumer)",
+        "G2C (Government to Citizen)"
+      ],
+      "ans": 2,
+      "explain": "Bikroy.com বা eBay-তে সাধারণ ক্রেতা/বিক্রেতা সরাসরি অন্য ক্রেতার কাছে ব্যবহৃত বা নতুন পণ্য বিক্রি করে, যা Consumer to Consumer (C2C) মডেল। [৪২তম বিসিএস]"
+    },
+    {
+      "id": 25,
+      "subject": "কম্পিউটার ও তথ্য প্রযুক্তি",
+      "topic": "নেটওয়ার্ক টপোলজি",
+      "q": "নিচের কোন টপোলজিতে একটি কম্পিউটার বিকল হলেও বাকি নেটওয়ার্ক সম্পূর্ণ সচল থাকে?",
+      "options": [
+        "স্টার টপোলজি",
+        "বাস টপোলজি",
+        "রিং টপোলজি",
+        "স্টার ও বাস উভয় টপোলজি"
+      ],
+      "ans": 3,
+      "explain": "স্টার ও বাস টপোলজিতে যেকোনো একটি সাধারণ ক্লায়েন্ট কম্পিউটার বা সংযোগ বিচ্ছিন্ন হলেও মূল ব্যাকবোন/সুইচ সচল থাকায় পুরো নেটওয়ার্ক বিকল হয় না।"
+    },
+    {
+      "id": 26,
+      "subject": "কম্পিউটার ও তথ্য প্রযুক্তি",
+      "topic": "কম্পিউটার নেটওয়ার্কের শ্রেণিবিভাগ",
+      "q": "একটি একক শহর বা মেট্রোপলিটন এলাকা জুড়ে বিস্তৃত কম্পিউটার নেটওয়ার্ককে কী বলা হয়?",
+      "options": [
+        "LAN",
+        "MAN",
+        "WAN",
+        "PAN"
+      ],
+      "ans": 1,
+      "explain": "একটি শহরের বিভিন্ন শাখা বা ভবন যুক্তকারী নেটওয়ার্ককে MAN (Metropolitan Area Network) বলা হয়। যেমন: ক্যাবল টিভি নেটওয়ার্ক।"
+    },
+    {
+      "id": 27,
+      "subject": "কম্পিউটার ও তথ্য প্রযুক্তি",
+      "topic": "নেটওয়ার্ক ডিভাইস",
+      "q": "OSI মডেলের ডাটা লিঙ্ক লেয়ারে (Data Link Layer) কাজ করে এবং MAC অ্যাড্রেসের ভিত্তিতে ডাটা প্যাকেট ফিল্টার করে কোন ডিভাইস?",
+      "options": [
+        "হাব (Hub)",
+        "সুইচ (Switch)",
+        "রাউটার (Router)",
+        "রিপিটার (Repeater)"
+      ],
+      "ans": 1,
+      "explain": "সুইচ (Switch) ডাটা লিঙ্ক লেয়ারে কাজ করে এবং ডিভাইসের ফিজিক্যাল বা MAC অ্যাড্রেসের ভিত্তিতে নির্দিষ্ট পোর্টে ডাটা ফ্রেম পাঠায়।"
+    },
+    {
+      "id": 28,
+      "subject": "কম্পিউটার ও তথ্য প্রযুক্তি",
+      "topic": "নেটওয়ার্ক ডিভাইস",
+      "q": "ভিন্ন প্রটোকল বিশিষ্ট দুটি ভিন্ন নেটওয়ার্ককে সংযুক্ত করতে কোন ডিভাইসটি ব্যবহৃত হয়?",
+      "options": [
+        "ব্রিজ (Bridge)",
+        "গেটওয়ে (Gateway)",
+        "সুইচ (Switch)",
+        "হাব (Hub)"
+      ],
+      "ans": 1,
+      "explain": "গেটওয়ে (Gateway) প্রটোকল কনভার্টার হিসেবে কাজ করে দুটি ভিন্ন প্রটোকল বিশিষ্ট নেটওয়ার্কের মধ্যে সংযোগ স্থাপন করে।"
+    },
+    {
+      "id": 29,
+      "subject": "কম্পিউটার ও তথ্য প্রযুক্তি",
+      "topic": "ইন্টারনেট প্রটোকল",
+      "q": "ওয়েব পেজ স্থানান্তরের জন্য ব্যবহৃত অ্যাপ্লিকেশন লেয়ার প্রটোকল কোনটি?",
+      "options": [
+        "FTP",
+        "HTTP / HTTPS",
+        "SMTP",
+        "DNS"
+      ],
+      "ans": 1,
+      "explain": "HTTP (Hypertext Transfer Protocol) বা নিরাপদ রূপ HTTPS-এর মাধ্যমে ওয়ার্ল্ড ওয়াইড ওয়েবে (WWW) ক্লায়েন্ট ও সার্ভারের মধ্যে ওয়েব পেজ আদান-প্রদান করা হয়।"
+    },
+    {
+      "id": 30,
+      "subject": "কম্পিউটার ও তথ্য প্রযুক্তি",
+      "topic": "ক্লাউড কম্পিউটিং",
+      "q": "Amazon Web Services (AWS EC2) এবং Google Compute Engine ক্লাউড সেবা মডেলের কোন স্তরে পড়ে?",
+      "options": [
+        "IaaS (Infrastructure as a Service)",
+        "PaaS (Platform as a Service)",
+        "SaaS (Software as a Service)",
+        "FaaS (Function as a Service)"
+      ],
+      "ans": 0,
+      "explain": "AWS EC2 ও Google Compute Engine গ্রাহকদের ভার্চুয়াল সার্ভার, প্রসেসর ও স্টোরেজ অবকাঠামো ভাড়া দেয়, যা IaaS (Infrastructure as a Service)।"
+    },
+    {
+      "id": 31,
+      "subject": "কম্পিউটার ও তথ্য প্রযুক্তি",
+      "topic": "মোবাইল নেটওয়ার্কের প্রজন্ম",
+      "q": "কোন মোবাইল প্রযুক্তিতে প্রথম SMS (Short Message Service) সেবা চালু হয়?",
+      "options": [
+        "1G",
+        "2G",
+        "3G",
+        "4G"
+      ],
+      "ans": 1,
+      "explain": "২য় প্রজন্মের (2G) ডিজিটাল সেলুলার প্রযুক্তিতে (GSM/CDMA) প্রথম ভয়েসের পাশাপাশি SMS ও MMS টেক্সট বার্তা সুবিধা চালু করা হয়।"
+    },
+    {
+      "id": 32,
+      "subject": "কম্পিউটার ও তথ্য প্রযুক্তি",
+      "topic": "সাইবার নিরাপত্তা",
+      "q": "অননুমোদিত প্রবেশ রোধে অভ্যন্তরীণ ব্যক্তিগত নেটওয়ার্ক ও ইন্টারনেটের মাঝে সুরক্ষাপ্রাচীর হিসেবে কোনটি কাজ করে?",
+      "options": [
+        "অ্যান্টিভাইরাস",
+        "ফায়ারওয়াল (Firewall)",
+        "স্পাইওয়্যার",
+        "কুকিজ"
+      ],
+      "ans": 1,
+      "explain": "ফায়ারওয়াল (Firewall) হার্ডওয়্যার বা সফটওয়্যারভিত্তিক নিরাপত্তা ব্যবস্থা যা ইনকামিং ও আউটগোয়িং নেটওয়ার্ক ট্রাফিক পরীক্ষা করে অননুমোদিত অ্যাক্সেস ব্লক করে।"
+    },
+    {
+      "id": 33,
+      "subject": "কম্পিউটার ও তথ্য প্রযুক্তি",
+      "topic": "ই-কমার্স",
+      "q": "Alibaba.com প্রধানত কোন ই-কমার্স বিজনেস মডেলের আওতায় কাজ করে?",
+      "options": [
+        "B2C",
+        "B2B (Business to Business)",
+        "C2C",
+        "C2B"
+      ],
+      "ans": 1,
+      "explain": "Alibaba.com মূলত পাইকারি বিক্রেতা/উৎপাদক এবং ব্যবসা প্রতিষ্ঠানের মধ্যে কেনাবেচার প্ল্যাটফর্ম, তাই এটি B2B (Business to Business) মডেল।"
+    },
+    {
+      "id": 34,
+      "subject": "আন্তর্জাতিক বিষয়াবলি",
+      "topic": "জাতিসংঘ (United Nations)",
+      "q": "জাতিসংঘের নিরাপত্তা পরিষদের (Security Council) স্থায়ী সদস্য দেশ সংখ্যা কতটি?",
+      "options": [
+        "১০টি",
+        "৫টি",
+        "১৫টি",
+        "৭টি"
+      ],
+      "ans": 1,
+      "explain": "জাতিসংঘ নিরাপত্তা পরিষদের মোট সদস্য ১৫টি— এর মধ্যে ৫টি স্থায়ী সদস্য (যুক্তরাষ্ট্র, যুক্তরাজ্য, ফ্রান্স, রাশিয়া, চীন) যাদের ভিটো power রয়েছে। [৪৩তম বিসিএস]"
+    },
+    {
+      "id": 35,
+      "subject": "আন্তর্জাতিক বিষয়াবলি",
+      "topic": "জাতিসংঘের বিশেষায়িত সংস্থাসমূহ",
+      "q": "জাতিসংঘ শরণার্থী বিষয়ক হাই কমিশনার (UNHCR)-এর সদর দপ্তর কোথায় অবস্থিত?",
+      "options": [
+        "নিউ ইয়র্ক",
+        "জেনিভা",
+        "প্যারিস",
+        "ভিয়েনা"
+      ],
+      "ans": 1,
+      "explain": "UNHCR (United Nations High Commissioner for Refugees)-এর সদর দপ্তর সুইজারল্যান্ডের জেনিভায় অবস্থিত। এটি ১৯৫৪ ও ১৯৮১ সালে শান্তিতে নোবেল পুরস্কার পায়। [৩৭তম বিসিএস]"
+    },
+    {
+      "id": 36,
+      "subject": "আন্তর্জাতিক বিষয়াবলি",
+      "topic": "বৈশ্বিক অর্থনৈতিক সংস্থাসমূহ",
+      "q": "বিশ্বব্যাংক গ্রুপের কোন অঙ্গসংগঠনটিকে 'Soft Loan Window' বা সহজ শর্তের ঋণদানকারী জানালা বলা হয়?",
+      "options": [
+        "IBRD",
+        "IDA (International Development Association)",
+        "IFC",
+        "MIGA"
+      ],
+      "ans": 1,
+      "explain": "IDA স্বল্পোন্নত ও উন্নয়নশীল দেশগুলোকে অতি নিম্ন সুদে বা বিনাসুদে দীর্ঘমেয়াদী ঋণ প্রদান করে, তাই একে বিশ্বব্যাংকের 'Soft Loan Window' বলা হয়। [৩৮তম বিসিএস]"
+    },
+    {
+      "id": 37,
+      "subject": "আন্তর্জাতিক বিষয়াবলি",
+      "topic": "বৈশ্বিক বাণিজ্য সংস্থাসমূহ",
+      "q": "বিশ্ব বাণিজ্য সংস্থা (WTO)-এর পূর্ববর্তী নাম কী ছিল?",
+      "options": [
+        "UNCTAD",
+        "GATT (General Agreement on Tariffs and Trade)",
+        "IMF",
+        "World Bank"
+      ],
+      "ans": 1,
+      "explain": "১ জানুয়ারি ১৯৯৫ সালে প্রতিষ্ঠিত WTO-এর পূর্বসূরী চুক্তি সংস্থা ছিল GATT (প্রতিষ্ঠা ১৯৪৭)। [৩৫তম বিসিএস]"
+    },
+    {
+      "id": 38,
+      "subject": "আন্তর্জাতিক বিষয়াবলি",
+      "topic": "আঞ্চলিক ও আন্তর্জাতিক জোটসমূহ",
+      "q": "দক্ষিণ এশীয় আঞ্চলিক সহযোগিতা সংস্থা (SAARC) ১৯৮৫ সালে কোথায় আনুষ্ঠানিকভাবে আত্মপ্রকাশ করে?",
+      "options": [
+        "কাঠমান্ডু",
+        "ঢাকা",
+        "নয়াদিল্লি",
+        "কলম্বো"
+      ],
+      "ans": 1,
+      "explain": "১৯৮৫ সালের ৭-৮ ডিসেম্বর ঢাকায় অনুষ্ঠিত ১ম সার্ক শীর্ষ সম্মেলনে সার্ক (SAARC) আনুষ্ঠানিকভাবে আত্মপ্রকাশ করে। এর সচিবালয় নেপালের কাঠমান্ডুতে অবস্থিত। [৪০তম বিসিএস]"
+    },
+    {
+      "id": 39,
+      "subject": "আন্তর্জাতিক বিষয়াবলি",
+      "topic": "আঞ্চলিক ও আন্তর্জাতিক জোটসমূহ",
+      "q": "ইসলামী সহযোগিতা সংস্থা (OIC)-এর প্রধান সচিবালয়/সদর দপ্তর কোথায় অবস্থিত?",
+      "options": [
+        "কায়রো",
+        "রিয়াদ",
+        "জেদ্দা",
+        "মক্কা"
+      ],
+      "ans": 2,
+      "explain": "১৯৬৯ সালে প্রতিষ্ঠিত OIC-এর সদর দপ্তর বা স্থায়ী সচিবালয় সৌদি আরবের জেদ্দায় অবস্থিত। [৪৪তম বিসিএস]"
+    },
+    {
+      "id": 40,
+      "subject": "আন্তর্জাতিক বিষয়াবলি",
+      "topic": "সামরিক জোটসমূহ",
+      "q": "উত্তর আটলান্টিক চুক্তি সংস্থা (NATO)-এর সদর দপ্তর কোথায় অবস্থিত?",
+      "options": [
+        "ওয়াশিংটন ডিসি",
+        "লন্ডন",
+        "ব্রাসেলস",
+        "জেনিভা"
+      ],
+      "ans": 2,
+      "explain": "১৯৪৯ সালে গঠিত সামরিক জোট ন্যাটো (NATO)-এর সদর দপ্তর বেলজিয়ামের রাজধানী ব্রাসেলসে অবস্থিত।"
+    },
+    {
+      "id": 41,
+      "subject": "আন্তর্জাতিক বিষয়াবলি",
+      "topic": "জাতিসংঘ (United Nations)",
+      "q": "জাতিসংঘ সনদ (UN Charter) আনুষ্ঠানিকভাবে কার্যকর হয় কোন তারিখে?",
+      "options": [
+        "২৬ জুন ১৯৪৫",
+        "২৪ অক্টোবর ১৯৪৫",
+        "১ জানুয়ারি ১৯৪৬",
+        "১০ ডিসেম্বর ১৯৪৮"
+      ],
+      "ans": 1,
+      "explain": "১৯৪৫ সালের ২৪ অক্টোবর জাতিসংঘ সনদ আনুষ্ঠানিকভাবে কার্যকর হওয়ার মাধ্যমে জাতিসংঘ প্রতিষ্ঠিত হয়। এজন্য প্রতি বছর ২৪ অক্টোবর 'জাতিসংঘ দিবস' হিসেবে পালিত হয়।"
+    },
+    {
+      "id": 42,
+      "subject": "আন্তর্জাতিক বিষয়াবলি",
+      "topic": "জাতিসংঘ (United Nations)",
+      "q": "জাতিসংঘের সাধারণ পরিষদের (UN General Assembly) প্রথম নারী সভাপতি কে ছিলেন?",
+      "options": [
+        "অ্যাঞ্জেলা মারকেল",
+        "বিজয়লক্ষ্মী পণ্ডিত",
+        "শিরিন এবাদি",
+        "মার্গারেট থ্যাচার"
+      ],
+      "ans": 1,
+      "explain": "১৯৫৩ সালে জাতিসংঘের সাধারণ পরিষদের ৮ম অধিবেশনে ভারতের বিজয়লক্ষ্মী পণ্ডিত প্রথম নারী সভাপতি হিসেবে নির্বাচিত হন।"
+    },
+    {
+      "id": 43,
+      "subject": "আন্তর্জাতিক বিষয়াবলি",
+      "topic": "আঞ্চলিক ও আন্তর্জাতিক জোটসমূহ",
+      "q": "BIMSTEC (বঙ্গোপসাগরীয় বহুক্ষেত্রীয় প্রযুক্তিগত ও অর্থনৈতিক সহযোগিতা উদ্যোগ)-এর স্থায়ী সচিবালয় কোথায় অবস্থিত?",
+      "options": [
+        "ব্যাংকক",
+        "কাঠমান্ডু",
+        "ঢাকা",
+        "কলম্বো"
+      ],
+      "ans": 2,
+      "explain": "৭টি সদস্য রাষ্ট্র নিয়ে গঠিত বিমসটেক (BIMSTEC)-এর স্থায়ী সচিবালয় বাংলাদেশের রাজধানী ঢাকায় (গুলশান) অবস্থিত।"
+    },
+    {
+      "id": 44,
+      "subject": "আন্তর্জাতিক বিষয়াবলি",
+      "topic": "আঞ্চলিক ও আন্তর্জাতিক জোটসমূহ",
+      "q": "আসিয়ান (ASEAN)-এর সদর দপ্তর কোথায় অবস্থিত?",
+      "options": [
+        "ব্যাংকক, থাইল্যান্ড",
+        "জাকার্তা, ইন্দোনেশিয়া",
+        "ম্যানিলা, ফিলিপাইন",
+        "কুয়ালালামপুর, মালয়েশিয়া"
+      ],
+      "ans": 1,
+      "explain": "১৯৬৭ সালে প্রতিষ্ঠিত দক্ষিণ-পূর্ব এশীয় দেশগুলোর জোট আসিয়ান (ASEAN)-এর সদর দপ্তর ইন্দোনেশিয়ার রাজধানী জাকার্তায় অবস্থিত।"
+    },
+    {
+      "id": 45,
+      "subject": "আন্তর্জাতিক বিষয়াবলি",
+      "topic": "জাতিসংঘের বিশেষায়িত সংস্থাসমূহ",
+      "q": "শিক্ষা, বিজ্ঞান ও সংস্কৃতি বিষয়ক আন্তর্জাতিক সংস্থা ইউনেস্কো (UNESCO)-এর সদর দপ্তর কোথায় অবস্থিত?",
+      "options": [
+        "জেনিভা",
+        "প্যারিস",
+        "রোম",
+        "ভিয়েনা"
+      ],
+      "ans": 1,
+      "explain": "UNESCO-এর সদর দপ্তর ফ্রান্সের রাজধানী প্যারিসে অবস্থিত। ইউনেস্কো ১৯৯৯ সালের ১৭ নভেম্বর ২১শে ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে স্বীকৃতি দেয়।"
+    },
+    {
+      "id": 46,
+      "subject": "আন্তর্জাতিক বিষয়াবলি",
+      "topic": "জাতিসংঘের বিশেষায়িত সংস্থাসমূহ",
+      "q": "আন্তর্জাতিক পরমাণু শক্তি সংস্থা (IAEA)-এর সদর দপ্তর কোথায় অবস্থিত?",
+      "options": [
+        "ভিয়েনা, অস্ট্রিয়া",
+        "জেনিভা, সুইজারল্যান্ড",
+        "হেগ, নেদারল্যান্ডস",
+        "নিউ ইয়র্ক, যুক্তরাষ্ট্র"
+      ],
+      "ans": 0,
+      "explain": "IAEA (International Atomic Energy Agency)-এর সদর দপ্তর অস্ট্রিয়ার রাজধানী ভিয়েনায় অবস্থিত।"
+    },
+    {
+      "id": 47,
+      "subject": "আন্তর্জাতিক বিষয়াবলি",
+      "topic": "বৈশ্বিক অর্থনৈতিক সংস্থাসমূহ",
+      "q": "বিশ্বব্যাংক (World Bank) এবং আন্তর্জাতিক মুদ্রা তহবিল (IMF) কোন চুক্তির মাধ্যমে প্রতিষ্ঠিত হয়?",
+      "options": [
+        "ভার্সাই চুক্তি (১৯১৯)",
+        "ব্রেটন উডস চুক্তি (১৯৪৪)",
+        "প্যারিস জলবায়ু চুক্তি",
+        "জেদ্দা চুক্তি"
+      ],
+      "ans": 1,
+      "explain": "১৯৪৪ সালে মার্কিন যুক্তরাষ্ট্রের নিউ হ্যাম্পশায়ারে অনুষ্ঠিত ব্রেটন উডস কনফারেন্সের মাধ্যমে বিশ্বব্যাংক ও আইএমএফ প্রতিষ্ঠিত হয়, তাই এদের 'ব্রেটন উডস টুইনস' বলা হয়।"
+    },
+    {
+      "id": 48,
+      "subject": "আন্তর্জাতিক বিষয়াবলি",
+      "topic": "আঞ্চলিক ও আন্তর্জাতিক জোটসমূহ",
+      "q": "ন্যাটো (NATO) সনদের কোন অনুচ্ছেদে বলা হয়েছে— 'একজন সদস্য রাষ্ট্রের ওপর আক্রমণ সকল সদস্যের ওপর আক্রমণ বলে গণ্য হবে'?",
+      "options": [
+        "অনুচ্ছেদ ১",
+        "অনুচ্ছেদ ৩",
+        "অনুচ্ছেদ ৫",
+        "অনুচ্ছেদ ১০"
+      ],
+      "ans": 2,
+      "explain": "ন্যাটো সনদের 'Article 5' বা অনুচ্ছেদ ৫ সম্মিলিত আত্মরক্ষা (Collective Defense) নীতি নির্ধারণ করে।"
+    },
+    {
+      "id": 49,
+      "subject": "আন্তর্জাতিক বিষয়াবলি",
+      "topic": "জাতিসংঘের বিশেষায়িত সংস্থাসমূহ",
+      "q": "জাতিসংঘের খাদ্য ও কৃষি সংস্থা (FAO)-এর সদর দপ্তর কোথায় অবস্থিত?",
+      "options": [
+        "রোম, ইতালি",
+        "জেনিভা, সুইজারল্যান্ড",
+        "প্যারিস, ফ্রান্স",
+        "লন্ডন, যুক্তরাজ্য"
+      ],
+      "ans": 0,
+      "explain": "FAO (Food and Agriculture Organization)-এর সদর দপ্তর ইতালির রাজধানী রোমে অবস্থিত।"
+    },
+    {
+      "id": 50,
+      "subject": "আন্তর্জাতিক বিষয়াবলি",
+      "topic": "জাতিসংঘ (United Nations)",
+      "q": "আন্তর্জাতিক বিচারালয় (International Court of Justice - ICJ)-এর সদর দপ্তর কোথায় অবস্থিত?",
+      "options": [
+        "নিউ ইয়র্ক, যুক্তরাষ্ট্র",
+        "হেগ, নেদারল্যান্ডস",
+        "জেনিভা, সুইজারল্যান্ড",
+        "ভিয়েনা, অস্ট্রিয়া"
+      ],
+      "ans": 1,
+      "explain": "জাতিসংঘের প্রধান বিচারিক অঙ্গ আন্তর্জাতিক বিচারালয় (ICJ)-এর সদর দপ্তর নেদারল্যান্ডসের দ্য হেগ (The Hague) শহরের শান্তি প্রাসাদে (Peace Palace) অবস্থিত। [৩৭তম বিসিএস]"
+    }
+  ]
+}

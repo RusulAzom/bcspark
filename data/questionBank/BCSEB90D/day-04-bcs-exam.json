@@ -1,0 +1,710 @@
+{
+  "examInfo": {
+    "examName": "BCSpark ৯০ দিনের বিসিএস প্রিলিমিনারি প্রস্তুতি কোর্স — Day 04 (Night Evaluation Test)",
+    "examType": "daily_evaluation",
+    "totalMarks": "50",
+    "totalQuestions": 50
+  },
+  "questions": [
+    {
+      "id": 1,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "চর্যাপদের আবিষ্কার, নামকরণ, পুঁথি ও প্রকাশনা",
+      "q": "বাংলা সাহিত্যের প্রাচীন যুগের একমাত্র স্বীকৃত নিদর্শনের নাম কোনটি?",
+      "options": [
+        "শ্রীকৃষ্ণকীর্তন",
+        "চর্যাপদ",
+        "মঙ্গলকাব্য",
+        "ডাকার্ণব"
+      ],
+      "ans": 1,
+      "explain": "বাংলা সাহিত্যের প্রাচীন যুগের (৬৫০-১২০০ খ্রি.) একমাত্র স্বীকৃত ও লিখিত নিদর্শনের নাম চর্যাপদ। [১০ম বিসিএস]"
+    },
+    {
+      "id": 2,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "চর্যাপদের আবিষ্কার, নামকরণ, পুঁথি ও প্রকাশনা",
+      "q": "চর্যাপদ কত সালে এবং কোথা থেকে প্রথম আবিষ্কৃত হয়?",
+      "options": [
+        "১৯০৭ সালে নেপালের রাজদরবারের রয়েল লাইব্রেরি থেকে",
+        "১৯১৬ সালে কলকাতার বঙ্গীয় সাহিত্য পরিষদ থেকে",
+        "১৯১২ সালে ঢাকা বিশ্ববিদ্যালয়ের লাইব্রেরি থেকে",
+        "১৯২৭ সালে তিব্বতের বৌদ্ধ বিহার থেকে"
+      ],
+      "ans": 0,
+      "explain": "মহামহোপাধ্যায় হরপ্রসাদ শাস্ত্রী ১৯০৭ সালে নেপালের রাজদরবারের 'রয়েল লাইব্রেরি' থেকে চর্যাপদের মূল পুঁথিটি আবিষ্কার করেন। [৩৬তম বিসিএস]"
+    },
+    {
+      "id": 3,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "চর্যাপদের আবিষ্কার, নামকরণ, পুঁথি ও প্রকাশনা",
+      "q": "হরপ্রসাদ শাস্ত্রী নেপাল থেকে যে মূল পুঁথিটি উদ্ধার করেছিলেন, তার প্রচ্ছদ নাম কী ছিল?",
+      "options": [
+        "চর্যাগীতিন পদাবলী",
+        "চর্যাচর্যবিনিশ্চয়",
+        "বৌদ্ধ গান ও দোহা",
+        "চর্যাগীতি কোষ"
+      ],
+      "ans": 1,
+      "explain": "হরপ্রসাদ শাস্ত্রী নেপালের রাজদরবার থেকে যে মূল পুঁথিটি উদ্ধার করেছিলেন তার গায়ে লেখা নাম ছিল 'চর্যাচর্যবিনিশ্চয়'।"
+    },
+    {
+      "id": 4,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "চর্যাপদের আবিষ্কার, নামকরণ, পুঁথি ও প্রকাশনা",
+      "q": "চর্যাপদ গ্রন্থাকারে কত সালে এবং কোথা থেকে প্রকাশিত হয়?",
+      "options": [
+        "১৯০৭ সালে এশিয়াটিক সোসাইটি থেকে",
+        "১৯১৬ সালে বঙ্গীয় সাহিত্য পরিষদ থেকে",
+        "১৯২১ সালে ঢাকা বিশ্ববিদ্যালয় থেকে",
+        "১৯২৭ সালে বিশ্বভারতী থেকে"
+      ],
+      "ans": 1,
+      "explain": "১৯১৬ সালে (১৩২৩ বঙ্গাব্দে) কলকাতার বঙ্গীয় সাহিত্য পরিষদ থেকে হরপ্রসাদ শাস্ত্রীর সম্পাদনায় চর্যাপদ গ্রন্থাকারে প্রকাশিত হয়। [৪৩তম বিসিএস]"
+    },
+    {
+      "id": 5,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "চর্যাপদের আবিষ্কার, নামকরণ, পুঁথি ও প্রকাশনা",
+      "q": "হরপ্রসাদ শাস্ত্রী সম্পাদিত 'হাজার বছরের পুরাণ বাংলা ভাষায় রচিত বৌদ্ধ গান ও দোহা' গ্রন্থে মোট কয়টি গ্রন্থ সংকলিত হয়েছিল?",
+      "options": [
+        "২টি",
+        "৩টি",
+        "৪টি",
+        "৫টি"
+      ],
+      "ans": 2,
+      "explain": "উক্ত গ্রন্থে ৪টি গ্রন্থ সংকলিত হয়েছিল: ১. চর্যাচর্যবিনিশ্চয় (চর্যাপদ), ২. সরহপাদের দোহা, ৩. কৃষ্ণাচার্যের দোহা, এবং ৪. ডাকার্ণব। [৩৮তম বিসিএস]"
+    },
+    {
+      "id": 6,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "চর্যাপদের পদকর্তা/কবিগণ, পদসংখ্যা ও তিব্বতি অনুবাদ",
+      "q": "হরপ্রসাদ শাস্ত্রী চর্যাপদের মূল ৫০টি পদের মধ্যে কতটি পদ উদ্ধার করতে সক্ষম হয়েছিলেন?",
+      "options": [
+        "৪৫টি",
+        "৪৬.৫টি",
+        "৪৭টি",
+        "৫০টি"
+      ],
+      "ans": 1,
+      "explain": "চর্যাপদের সংকলনে মোট ৫০টি পদ থাকার কথা বলা হলেও হরপ্রসাদ শাস্ত্রী সাড়ে ছেচল্লিশটি (৪৬.৫টি) পদ উদ্ধার করতে পেরেছিলেন। [১১তম বিসিএস]"
+    },
+    {
+      "id": 7,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "চর্যাপদের পদকর্তা/কবিগণ, পদসংখ্যা ও তিব্বতি অনুবাদ",
+      "q": "চর্যাপদের কোন পদটি খণ্ডিত বা অর্ধেক আকারে পাওয়া গেছে?",
+      "options": [
+        "১০ নম্বর পদ",
+        "২৩ নম্বর পদ",
+        "২৪ নম্বর পদ",
+        "৪৮ নম্বর পদ"
+      ],
+      "ans": 1,
+      "explain": "চর্যাপদের ২৩ নম্বর পদটি (রচয়িতা: ভুসুকুপা) খণ্ডিত বা অর্ধেক আকারে পাওয়া গেছে। ২৪, ২৫ ও ৪৮ নম্বর পদগুলো পাওয়া যায়নি। [৩৯তম বিসিএস]"
+    },
+    {
+      "id": 8,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "চর্যাপদের পদকর্তা/কবিগণ, পদসংখ্যা ও তিব্বতি অনুবাদ",
+      "q": "চর্যাপদের আদি কবি বা ১ম পদের রচয়িতা কে?",
+      "options": [
+        "কাহ্নপা",
+        "লুইপা",
+        "ভুসুকুপা",
+        "শবরপা"
+      ],
+      "ans": 1,
+      "explain": "চর্যাপদের ১ নম্বর পদের রচয়িতা এবং চর্যাপদের আদি কবি হলেন লুইপা। [৩৫তম বিসিএস]"
+    },
+    {
+      "id": 9,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "চর্যাপদের পদকর্তা/কবিগণ, পদসংখ্যা ও তিব্বতি অনুবাদ",
+      "q": "চর্যাপদে সর্বাধিক সংখ্যক পদ (১৩টি পদ) কে রচনা করেছেন?",
+      "options": [
+        "লুইপা",
+        "কাহ্নপা",
+        "ভুসুকুপা",
+        "কুক্কুরীপা"
+      ],
+      "ans": 1,
+      "explain": "চর্যাপদে সর্বাধিক ১৩টি পদ রচনা করেন কাহ্নপা। দ্বিতীয় সর্বাধিক ৮টি পদ রচনা করেন ভুসুকুপা। [৩৭তম বিসিএস]"
+    },
+    {
+      "id": 10,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "চর্যাপদের পদকর্তা/কবিগণ, পদসংখ্যা ও তিব্বতি অনুবাদ",
+      "q": "চর্যাপদের একমাত্র নারী পদকর্তা বা কবি কে ছিলেন?",
+      "options": [
+        "লুইপা",
+        "কুক্কুরীপা",
+        "শবরপা",
+        "মাতঙ্গীপা"
+      ],
+      "ans": 1,
+      "explain": "চর্যাপদের পদকর্তাদের মধ্যে কুক্কুরীপা ছিলেন একমাত্র নারী পদকর্তা। তিনি মোট ৩টি পদ রচনা করেন। [৩২তম বিসিএস]"
+    },
+    {
+      "id": 11,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "চর্যাপদের পদকর্তা/কবিগণ, পদসংখ্যা ও তিব্বতি অনুবাদ",
+      "q": "\"আজি ভুসুকু বঙ্গালী ভইলী\" – পদটি চর্যাপদের কত নম্বর পদে এবং কার দ্বারা রচিত?",
+      "options": [
+        "১ নম্বর পদ (লুইপা)",
+        "৬ নম্বর পদ (কাহ্নপা)",
+        "২৩ নম্বর পদ (ভুসুকুপা)",
+        "৩৩ নম্বর পদ (ঢেণ্টনপা)"
+      ],
+      "ans": 2,
+      "explain": "২৩ নম্বর পদে ভুসুকুপা নিজেকে 'বাঙালি' বলে দাবি করে লিখেছেন \"আজি ভুসুকু বঙ্গালী ভইলী\"। [৪১তম বিসিএস]"
+    },
+    {
+      "id": 12,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "চর্যাপদের পদকর্তা/কবিগণ, পদসংখ্যা ও তিব্বতি অনুবাদ",
+      "q": "১৯২৭ সালে চর্যাপদের তিব্বতি অনুবাদ কে আবিষ্কার করেন?",
+      "options": [
+        "হরপ্রসাদ শাস্ত্রী",
+        "ড. সুনীতিকুমার চট্টোপাধ্যায়",
+        "ড. প্রবোধচন্দ্র বাগচী",
+        "ড. মুহম্মদ শহীদুল্লাহ"
+      ],
+      "ans": 2,
+      "explain": "১৯২৭ সালে ড. প্রবোধচন্দ্র বাগচী তিব্বতে গিয়ে চর্যাপদের তিব্বতি অনুবাদ আবিষ্কার করেন। [৪০তম বিসিএস]"
+    },
+    {
+      "id": 13,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "চর্যাপদের ভাষা, কাব্যরীতি, সান্ধ্য ভাষা ও ছন্দ",
+      "q": "চর্যাপদের ভাষা যে বাংলা তা ভাষাতাত্ত্বিক প্রমাণের মাধ্যমে প্রথম কে প্রতিষ্ঠা করেন?",
+      "options": [
+        "হরপ্রসাদ শাস্ত্রী (১৯০৭)",
+        "ড. সুনীতিকুমার চট্টোপাধ্যায় (১৯২৬)",
+        "ড. মুহম্মদ শহীদুল্লাহ (১৯৩০)",
+        "সুকুমার সেন (১৯৪০)"
+      ],
+      "ans": 1,
+      "explain": "১৯২৬ সালে ড. সুনীতিকুমার চট্টোপাধ্যায় তাঁর ODBL (The Origin and Development of the Bengali Language) গ্রন্থে বৈজ্ঞানিক বিশ্লেষণের মাধ্যমে চর্যাপদের ভাষাকে বাংলা বলে প্রতিষ্ঠা করেন। [৪০তম বিসিএস]"
+    },
+    {
+      "id": 14,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "চর্যাপদের ভাষা, কাব্যরীতি, সান্ধ্য ভাষা ও ছন্দ",
+      "q": "চর্যাপদের ভাষাকে 'আলো-আঁধারি' বা 'সন্ধ্যা ভাষা' (সান্ধ্য ভাষা) কে বলেছেন?",
+      "options": [
+        "ড. সুনীতিকুমার চট্টোপাধ্যায়",
+        "হরপ্রসাদ শাস্ত্রী",
+        "ড. প্রবোধচন্দ্র বাগচী",
+        "সুচরিতা সেন"
+      ],
+      "ans": 1,
+      "explain": "চর্যাপদের ভাষা কিছুটা স্পষ্ট ও কিছুটা অস্পষ্ট বা সংকেতময় হওয়ায় হরপ্রসাদ শাস্ত্রী একে 'আলো-আঁধারি' বা 'সন্ধ্যা ভাষা' বলেছেন। [৩৯তম বিসিএস]"
+    },
+    {
+      "id": 15,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "চর্যাপদের ভাষা, কাব্যরীতি, সান্ধ্য ভাষা ও ছন্দ",
+      "q": "চর্যাপদের পদগুলো প্রধানত কোন ছন্দে রচিত?",
+      "options": [
+        "স্বরবৃত্ত ছন্দ",
+        "মাত্রাবৃত্ত ছন্দ (পাদাকুলক)",
+        "অক্ষরবৃত্ত ছন্দ",
+        "অমিত্রাক্ষর ছন্দ"
+      ],
+      "ans": 1,
+      "explain": "চর্যাপদের গানগুলো প্রধানত মাত্রাবৃত্ত ছন্দে রচিত (যার প্রাচীন নাম 'পাদাকুলক' ছন্দ)। [৩২তম বিসিএস]"
+    },
+    {
+      "id": 16,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "চর্যাপদের তৎকালীন সমাজচিত্র, ধর্মমত ও বিখ্যাত পদাবলি",
+      "q": "\"টালত মোর ঘর নাহি পরবেশী / হাঁড়ীত ভাত নাহি নিতি আবেসী\" – বিখ্যাত পঙ্ক্তিটি চর্যাপদের কোন কবির?",
+      "options": [
+        "ভুসুকুপা",
+        "ঢেণ্টনপা",
+        "কাহ্নপা",
+        "শবরপা"
+      ],
+      "ans": 1,
+      "explain": "চর্যাপদের ৩৩ নম্বর পদে কবি ঢেণ্টনপা দারিদ্র্যের করুণ চিত্র ফুটিয়ে তুলতে এ বিখ্যাত চরণটি রচনা করেন। [৪৪তম বিসিএস]"
+    },
+    {
+      "id": 17,
+      "subject": "বাংলা ভাষা ও সাহিত্য",
+      "topic": "চর্যাপদের তৎকালীন সমাজচিত্র, ধর্মমত ও বিখ্যাত পদাবলি",
+      "q": "\"আপনা মাংসে হরিণা বৈরী\" – চরণটি চর্যাপদের কত নম্বর পদের অংশ এবং এর রচয়িতা কে?",
+      "options": [
+        "১ নম্বর পদ (লুইপা)",
+        "৬ নম্বর পদ (ভুসুকুপা)",
+        "১০ নম্বর পদ (কাহ্নপা)",
+        "৩৩ নম্বর পদ (ঢেণ্টনপা)"
+      ],
+      "ans": 1,
+      "explain": "\"আপনা মাংসে হরিণা বৈরী\" (হরিণের মাংসই তার নিজের শত্রুর কারণ) – এটি চর্যাপদের ৬ নম্বর পদের অন্তর্ভুক্ত এবং এর রচয়িতা ভুসুকুপা। [৩৮তম বিসিএস]"
+    },
+    {
+      "id": 18,
+      "subject": "English Literature",
+      "topic": "The Elizabethan Period & Major Dramatists",
+      "q": "Which literary era is widely known as the 'Golden Age of English Literature'?",
+      "options": [
+        "The Anglo-Saxon Period",
+        "The Renaissance / Elizabethan Period",
+        "The Neoclassical Period",
+        "The Romantic Period"
+      ],
+      "ans": 1,
+      "explain": "The Elizabethan Period (1558–1603), named after Queen Elizabeth I, is known as the Golden Age of English Literature and Drama. [41st BCS]"
+    },
+    {
+      "id": 19,
+      "subject": "English Literature",
+      "topic": "The Elizabethan Period & Major Dramatists",
+      "q": "Who is considered the pioneer of 'Blank Verse' and the 'Father of English Drama'?",
+      "options": [
+        "William Shakespeare",
+        "Christopher Marlowe",
+        "Edmund Spenser",
+        "Ben Jonson"
+      ],
+      "ans": 1,
+      "explain": "Christopher Marlowe (author of Doctor Faustus, The Jew of Malta) introduced Blank Verse into English drama and is known as the Father of English Drama. [43rd BCS]"
+    },
+    {
+      "id": 20,
+      "subject": "English Literature",
+      "topic": "The Elizabethan Period & Major Dramatists",
+      "q": "Who was given the title 'Poet of Poets' by Charles Lamb?",
+      "options": [
+        "William Shakespeare",
+        "Edmund Spenser",
+        "John Milton",
+        "John Donne"
+      ],
+      "ans": 1,
+      "explain": "Edmund Spenser, famous for his epic poem 'The Faerie Queene', was termed the 'Poet of Poets' by Charles Lamb. [37th BCS]"
+    },
+    {
+      "id": 21,
+      "subject": "English Literature",
+      "topic": "William Shakespeare: Plays & Tragedies",
+      "q": "Who is affectionately known as the 'Bard of Avon'?",
+      "options": [
+        "Christopher Marlowe",
+        "William Shakespeare",
+        "Francis Bacon",
+        "Sir Philip Sidney"
+      ],
+      "ans": 1,
+      "explain": "William Shakespeare was born in Stratford-upon-Avon and is traditionally called England's national poet or the 'Bard of Avon'. [35th BCS]"
+    },
+    {
+      "id": 22,
+      "subject": "English Literature",
+      "topic": "William Shakespeare: Plays & Tragedies",
+      "q": "\"To be, or not to be, that is the question\" is a world-famous soliloquy from which Shakespearean play?",
+      "options": [
+        "Macbeth",
+        "Othello",
+        "Hamlet",
+        "King Lear"
+      ],
+      "ans": 2,
+      "explain": "This iconic soliloquy about existence and death is spoken by Prince Hamlet in Shakespeare's tragic play 'Hamlet'. [38th BCS]"
+    },
+    {
+      "id": 23,
+      "subject": "English Literature",
+      "topic": "William Shakespeare: Plays & Tragedies",
+      "q": "In Shakespeare's tragedy 'Othello', who is the villainous character that orchestrates Othello's downfall through fatal jealousy?",
+      "options": [
+        "Cassio",
+        "Iago",
+        "Roderigo",
+        "Brutus"
+      ],
+      "ans": 1,
+      "explain": "Iago is the scheming villain in 'Othello' who manipulates Othello into believing Desdemona is unfaithful. [42nd BCS]"
+    },
+    {
+      "id": 24,
+      "subject": "English Literature",
+      "topic": "William Shakespeare: Plays & Tragedies",
+      "q": "\"All the perfumes of Arabia will not sweeten this little hand\" – Who utters this famous line in 'Macbeth'?",
+      "options": [
+        "Macbeth",
+        "Lady Macbeth",
+        "Banquo",
+        "Macduff"
+      ],
+      "ans": 1,
+      "explain": "Lady Macbeth utters this line in Act V of 'Macbeth' while sleepwalking, overwhelmed by guilt over King Duncan's murder. [40th BCS]"
+    },
+    {
+      "id": 25,
+      "subject": "English Literature",
+      "topic": "William Shakespeare: Comedies & Last Plays",
+      "q": "\"All the world's a stage, and all the men and women merely players\" – From which comedy by Shakespeare is this quote taken?",
+      "options": [
+        "Twelfth Night",
+        "As You Like It",
+        "The Merchant of Venice",
+        "Much Ado About Nothing"
+      ],
+      "ans": 1,
+      "explain": "Spoken by Jaques in Act II, Scene VII of Shakespeare's famous pastoral comedy 'As You Like It'. [36th BCS]"
+    },
+    {
+      "id": 26,
+      "subject": "English Literature",
+      "topic": "William Shakespeare: Comedies & Last Plays",
+      "q": "Which character in 'The Merchant of Venice' is famous for demanding a 'pound of flesh' as penalty?",
+      "options": [
+        "Antonio",
+        "Bassanio",
+        "Shylock",
+        "Portia"
+      ],
+      "ans": 2,
+      "explain": "Shylock, a Jewish moneylender in Venice, demands a pound of Antonio's flesh upon default of loan repayment. [29th BCS]"
+    },
+    {
+      "id": 27,
+      "subject": "English Literature",
+      "topic": "William Shakespeare: Comedies & Last Plays",
+      "q": "The characters Prospero, Miranda, and Caliban belong to which famous play by William Shakespeare?",
+      "options": [
+        "The Tempest",
+        "A Midsummer Night's Dream",
+        "The Winter's Tale",
+        "Cymbeline"
+      ],
+      "ans": 0,
+      "explain": "Prospero (sorcerer and rightful Duke of Milan), his daughter Miranda, and the monster Caliban are central characters in 'The Tempest'. [37th BCS]"
+    },
+    {
+      "id": 28,
+      "subject": "English Literature",
+      "topic": "17th Century Literature",
+      "q": "Who wrote the monumental epic poem 'Paradise Lost'?",
+      "options": [
+        "John Donne",
+        "John Milton",
+        "Alexander Pope",
+        "John Dryden"
+      ],
+      "ans": 1,
+      "explain": "John Milton wrote the epic poem 'Paradise Lost' (published in 1667) in blank verse, dealing with the Fall of Man. [36th BCS]"
+    },
+    {
+      "id": 29,
+      "subject": "English Literature",
+      "topic": "17th Century Literature",
+      "q": "Who is celebrated as the leader and master of 'Metaphysical Poetry' in English literature?",
+      "options": [
+        "John Milton",
+        "John Donne",
+        "Andrew Marvell",
+        "Robert Herrick"
+      ],
+      "ans": 1,
+      "explain": "John Donne (author of 'The Sun Rising', 'A Valediction: Forbidding Mourning') is the leading figure of Metaphysical Poetry. [41st BCS]"
+    },
+    {
+      "id": 30,
+      "subject": "English Literature",
+      "topic": "17th Century Literature",
+      "q": "Who is known as the 'Father of English Essays / Prose' for works like 'Of Studies' and 'Of Truth'?",
+      "options": [
+        "Francis Bacon",
+        "Samuel Johnson",
+        "Charles Lamb",
+        "William Hazlitt"
+      ],
+      "ans": 0,
+      "explain": "Francis Bacon introduced the essay genre into English and earned the title Father of English Essays / Prose. [39th BCS]"
+    },
+    {
+      "id": 31,
+      "subject": "English Literature",
+      "topic": "17th Century Literature",
+      "q": "\"Reading maketh a full man; conference a ready man; and writing an exact man\" – Who wrote this famous prose line?",
+      "options": [
+        "Francis Bacon",
+        "John Milton",
+        "William Shakespeare",
+        "Christopher Marlowe"
+      ],
+      "ans": 0,
+      "explain": "This famous quotation is from Francis Bacon's celebrated essay 'Of Studies'. [39th BCS]"
+    },
+    {
+      "id": 32,
+      "subject": "English Literature",
+      "topic": "Vocabulary Stories (Day 4)",
+      "q": "What is the synonym of the word 'Arrogant' as used in the Day 4 Vocabulary Story 'The Tortoise and the Hare'?",
+      "options": [
+        "Humble",
+        "Modest",
+        "Haughty",
+        "Timid"
+      ],
+      "ans": 2,
+      "explain": "In the Day 4 story, 'arrogant' describes the proud, overbearing hare. Synonym: Haughty / Conceited / Proud."
+    },
+    {
+      "id": 33,
+      "subject": "English Literature",
+      "topic": "Vocabulary Stories (Day 4)",
+      "q": "What is the antonym of the word 'Humble' as used in the Day 4 Vocabulary Story?",
+      "options": [
+        "Modest",
+        "Meek",
+        "Boastful",
+        "Submissive"
+      ],
+      "ans": 2,
+      "explain": "In the story, the tortoise is described as 'humble' (modest, unpretentious). Its antonym is 'boastful' or 'arrogant'."
+    },
+    {
+      "id": 34,
+      "subject": "নৈতিকতা, মূল্যবোধ ও সু-শাসন",
+      "topic": "মূল্যবোধের ধারণা, উৎপত্তি, বৈশিষ্ট্য ও শ্রেণিবিভাগ",
+      "q": "সমাজবিজ্ঞানী এম. ডাব্লিউ. পামফ্রে (M. W. Pumphrey)-র মতে মূল্যবোধের সংজ্ঞা কোনটি?",
+      "options": [
+        "মূল্যবোধ হলো সমাজ অনুমোদিত কাঙ্ক্ষিত আচরণের মাপকাঠি",
+        "ভালো-মন্দ, ঠিক-ভুল, কাঙ্ক্ষিত-অকাঙ্ক্ষিত বিষয়ে সমাজের মানুষের যৌথ ধারণা",
+        "আইনের প্রতি শ্রদ্ধাবোধই হলো একমাত্র মূল্যবোধ",
+        "অর্থনৈতিক সচ্ছলতার সামাজিক মানদণ্ড"
+      ],
+      "ans": 1,
+      "explain": "সমাজবিজ্ঞানী পামফ্রে-র মতে, \"মূল্যবোধ হলো ভালো-মন্দ, ঠিক-ভুল, কাঙ্ক্ষিত-অকাঙ্ক্ষিত বিষয়ে সমাজের মানুষের যৌথ ধারণা।\""
+    },
+    {
+      "id": 35,
+      "subject": "নৈতিকতা, মূল্যবোধ ও সু-শাসন",
+      "topic": "মূল্যবোধের ধারণা, উৎপত্তি, বৈশিষ্ট্য ও শ্রেণিবিভাগ",
+      "q": "সামাজিক মূল্যবোধের অন্যতম প্রধান ভিত্তি বা উপাদান কোনটি?",
+      "options": [
+        "অর্থনৈতিক প্রবৃদ্ধি",
+        "সামাজিক ন্যায়বিচার ও ঔচিত্যবোধ",
+        "সামরিক শক্তি",
+        "দলীয় অনুগত্য"
+      ],
+      "ans": 1,
+      "explain": "সামাজিক ন্যায়বিচার, নীতি ও ঔচিত্যবোধ হলো মূল্যবোধের প্রধান ভিত্তি ও মৌলিক উপাদান। [৪১তম বিসিএস]"
+    },
+    {
+      "id": 36,
+      "subject": "নৈতিকতা, মূল্যবোধ ও সু-শাসন",
+      "topic": "মূল্যবোধের ধারণা, উৎপত্তি, বৈশিষ্ট্য ও শ্রেণিবিভাগ",
+      "q": "ব্যক্তিগত মূল্যবোধের প্রধানতম উপাদান কোনটি?",
+      "options": [
+        "ক্ষমতার বিকাশ",
+        "আত্মসংযম ও সততা",
+        "সম্পদ অর্জন",
+        "সামাজিক প্রতিষ্ঠা"
+      ],
+      "ans": 1,
+      "explain": "ব্যক্তিগত মূল্যবোধের মূল চালিকাশক্তি হলো আত্মসংযম, সততা ও বিবেকবোধ। [৪৩তম বিসিএস]"
+    },
+    {
+      "id": 37,
+      "subject": "নৈতিকতা, মূল্যবোধ ও সু-শাসন",
+      "topic": "মূল্যবোধের ধারণা, উৎপত্তি, বৈশিষ্ট্য ও শ্রেণিবিভাগ",
+      "q": "গণতান্ত্রিক মূল্যবোধের অন্যতম প্রধান চাবিকাঠি কোনটি?",
+      "options": [
+        "একনায়কতন্ত্র",
+        "সহনশীলতা ও পরমতসহিষ্ণুতা",
+        "সামরিক শাসন",
+        "একদলীয় ব্যবস্থা"
+      ],
+      "ans": 1,
+      "explain": "ভিন্ন মতের প্রতি শ্রদ্ধা প্রদর্শন অর্থাৎ পরমতসহিষ্ণুতা বা সহনশীলতা হলো গণতান্ত্রিক মূল্যবোধের ভিত্তি। [৩৮তম বিসিএস]"
+    },
+    {
+      "id": 38,
+      "subject": "নৈতিকতা, মূল্যবোধ ও সু-শাসন",
+      "topic": "সু-শাসনের ধারণা, সংজ্ঞা, বিকাশ ও বিশ্বব্যাংকের ভূমিকা",
+      "q": "আন্তর্জাতিক আর্থিক সংস্থা বিশ্বব্যাংক (World Bank) কত সালে সর্বপ্রথম 'সু-শাসন' (Good Governance) প্রত্যয়টি ব্যবহার করে?",
+      "options": [
+        "১৯৭৫ সালে",
+        "১৯৮৯ সালে",
+        "১৯৯২ সালে",
+        "১৯৯৭ সালে"
+      ],
+      "ans": 1,
+      "explain": "বিশ্বব্যাংক ১৯৮৯ সালে সাব-সাহারান আফ্রিকান দেশগুলোর প্রশাসনিক মন্দা ব্যাখ্যা করতে প্রথম 'Good Governance' প্রত্যয়টি ব্যবহার করে। [৪০তম বিসিএস]"
+    },
+    {
+      "id": 39,
+      "subject": "নৈতিকতা, মূল্যবোধ ও সু-শাসন",
+      "topic": "সু-শাসনের ধারণা, সংজ্ঞা, বিকাশ ও বিশ্বব্যাংকের ভূমিকা",
+      "q": "বিশ্বব্যাংক কত সালে 'Governance and Development' শীর্ষক প্রতিবেদনে সু-শাসনের সুস্পষ্ট সংজ্ঞা প্রদান করে?",
+      "options": [
+        "১৯৮৯ সালে",
+        "১৯৯২ সালে",
+        "১৯৯৫ সালে",
+        "২০০০ সালে"
+      ],
+      "ans": 1,
+      "explain": "বিশ্বব্যাংক ১৯৯২ সালে প্রকাশিত 'Governance and Development' প্রতিবেদনে সু-শাসনের প্রাতিষ্ঠানিক সংজ্ঞা নির্দেশ করে। [৩৫তম বিসিএস]"
+    },
+    {
+      "id": 40,
+      "subject": "নৈতিকতা, মূল্যবোধ ও সু-শাসন",
+      "topic": "সু-শাসনের ধারণা, সংজ্ঞা, বিকাশ ও বিশ্বব্যাংকের ভূমিকা",
+      "q": "জাতিসংঘ উন্নয়ন কর্মসূচি (UNDP) ১৯৯৭ সালে সু-শাসনের কয়টি প্রধান উপাদান চিহ্নিত করেছিল?",
+      "options": [
+        "৪টি",
+        "৬টি",
+        "৯টি",
+        "১২টি"
+      ],
+      "ans": 2,
+      "explain": "UNDP ১৯৯৭ সালে সু-শাসনের ৯টি প্রধান স্তম্ভ/উপাদান উল্লেখ করে (যেমন: অংশগ্রহণ, স্বচ্ছতা, জবাবদিহিতা ইত্যাদি)। [৪৪তম বিসিএস]"
+    },
+    {
+      "id": 41,
+      "subject": "নৈতিকতা, মূল্যবোধ ও সু-শাসন",
+      "topic": "সু-শাসনের ধারণা, সংজ্ঞা, বিকাশ ও বিশ্বব্যাংকের ভূমিকা",
+      "q": "বিশ্বব্যাংকের মতে সু-শাসনের মূল স্তম্ভ কয়টি?",
+      "options": [
+        "৩টি",
+        "৪টি",
+        "৫টি",
+        "৮টি"
+      ],
+      "ans": 1,
+      "explain": "বিশ্বব্যাংকের মতে সু-শাসনের মূল স্তম্ভ ৪টি: ১. সামাজিক দায়িত্বশীলতা, ২. প্রাতিষ্ঠানিক সক্ষমতা, ৩. স্বচ্ছতা, ৪. জবাবদিহিতা।"
+    },
+    {
+      "id": 42,
+      "subject": "নৈতিকতা, মূল্যবোধ ও সু-শাসন",
+      "topic": "সু-শাসনের মূল স্তম্ভ ও সামাজিক মূল্যবোধের সম্পর্ক",
+      "q": "সু-শাসনের সবচেয়ে গুরুত্বপূর্ণ মূল চাবিকাঠি ও পূর্বশর্ত কোনটি?",
+      "options": [
+        "স্বচ্ছতা ও জবাবদিহিতা",
+        "আমলাতন্ত্রের প্রাধান্য",
+        "কর বৃদ্ধি",
+        "কেন্দ্রীয় নিয়ন্ত্রণ"
+      ],
+      "ans": 0,
+      "explain": "সরকারি কাজে স্বচ্ছতা ও জনগণের কাছে জবাবদিহিতা নিশ্চিত করাই হলো সু-শাসনের মূল চাবিকাঠি। [৩৭তম বিসিএস]"
+    },
+    {
+      "id": 43,
+      "subject": "নৈতিকতা, মূল্যবোধ ও সু-শাসন",
+      "topic": "সু-শাসনের মূল স্তম্ভ ও সামাজিক মূল্যবোধের সম্পর্ক",
+      "q": "আইনের শাসন (Rule of Law) নিশ্চিত করার প্রধান পূর্বশর্ত কোনটি?",
+      "options": [
+        "বিচার বিভাগের স্বাধীনতা",
+        "আইনসভার সার্বভৌমত্ব",
+        "নির্বাহী বিভাগের ক্ষমতা বৃদ্ধি",
+        "পুলিশি তদারকি"
+      ],
+      "ans": 0,
+      "explain": "বিচার বিভাগ নিরপেক্ষ ও স্বাধীন না হলে আইনের শাসন ও মৌলিক অধিকার রক্ষা সম্ভব নয়, তাই এটি প্রধান পূর্বশর্ত। [৩৮তম বিসিএস]"
+    },
+    {
+      "id": 44,
+      "subject": "নৈতিকতা, মূল্যবোধ ও সু-শাসন",
+      "topic": "সু-শাসনের মূল স্তম্ভ ও সামাজিক মূল্যবোধের সম্পর্ক",
+      "q": "সু-শাসনের কোন উপাদানটি সরকারি কার্যক্রম জনগণের নিকট উন্মুক্ত রাখাকে নির্দেশ করে?",
+      "options": [
+        "জবাবদিহিতা",
+        "স্বচ্ছতা (Transparency)",
+        "দক্ষতা",
+        "অংশগ্রহণ"
+      ],
+      "ans": 1,
+      "explain": "স্বচ্ছতা (Transparency) বলতে বোঝায় তথ্য প্রাপ্তির সুযোগ এবং সরকারি সিদ্ধান্ত ও কার্যক্রমের উন্মুক্ততা। [৪২তম বিসিএস]"
+    },
+    {
+      "id": 45,
+      "subject": "নৈতিকতা, মূল্যবোধ ও সু-শাসন",
+      "topic": "মূল্যবোধের ধারণা, উৎপত্তি, বৈশিষ্ট্য ও শ্রেণিবিভাগ",
+      "q": "নিচের কোনটি নাগরিকের সুশীল সমাজ গঠনে 'আইনের প্রতি শ্রদ্ধা' প্রকাশ করে?",
+      "options": [
+        "সামাজিক মূল্যবোধ",
+        "রাজনৈতিক মূল্যবোধ",
+        "আইনগত ও নৈতিক মূল্যবোধ",
+        "অর্থনৈতিক মূল্যবোধ"
+      ],
+      "ans": 2,
+      "explain": "আইনের প্রতি শ্রদ্ধাবোধ ও নিয়মশৃঙ্খলা মেনে চলা নাগরিকের আইনগত ও নৈতিক মূল্যবোধের অন্তর্ভুক্ত।"
+    },
+    {
+      "id": 46,
+      "subject": "নৈতিকতা, মূল্যবোধ ও সু-শাসন",
+      "topic": "সু-শাসনের মূল স্তম্ভ ও সামাজিক মূল্যবোধের সম্পর্ক",
+      "q": "সু-শাসন ও মূল্যবোধের পারস্পরিক সম্পর্ককে নিচের কোন বাক্যে সঠিকভাবে প্রকাশ করা যায়?",
+      "options": [
+        "মূল্যবোধ ও সু-শাসন পরস্পরের বিরোধী",
+        "মূল্যবোধ হলো সু-শাসনের নৈতিক ভিত্তি এবং সু-শাসন হলো মূল্যবোধের প্রাতিষ্ঠানিক রূপ",
+        "সু-শাসন প্রতিষ্ঠায় মূল্যবোধের কোনো ভূমিকা নেই",
+        "মূল্যবোধ কেবল আইনের মাধ্যমে জোরপূর্বক চাপিয়ে দেওয়া সম্ভব"
+      ],
+      "ans": 1,
+      "explain": "মূল্যবোধ নাগরিকদের মনে নৈতিক চেতনা জাগ্রত করে এবং সু-শাসন প্রশাসনিক কাঠামোর মাধ্যমে তা বাস্তবায়ন করে।"
+    },
+    {
+      "id": 47,
+      "subject": "নৈতিকতা, মূল্যবোধ ও সু-শাসন",
+      "topic": "সু-শাসনের মূল স্তম্ভ ও সামাজিক মূল্যবোধের সম্পর্ক",
+      "q": "যে সমাজে জবাবদিহিতা ও স্বচ্ছতার অভাব থাকে, সেখানে নিচের কোনটি বিস্তার লাভ করে?",
+      "options": [
+        "সু-শাসন",
+        "দুর্নীতি ও স্বজনপ্রীতি",
+        "অর্থনৈতিক সমতা",
+        "সামাজিক স্থায়িত্ব"
+      ],
+      "ans": 1,
+      "explain": "স্বচ্ছতা ও জবাবদিহিতার অভাবে দুর্নীতি, স্বজনপ্রীতি ও ক্ষমতার অপব্যবহার বৃদ্ধি পায়, যা সু-শাসনের প্রধান অন্তরায়। [৩৬তম বিসিএস]"
+    },
+    {
+      "id": 48,
+      "subject": "নৈতিকতা, মূল্যবোধ ও সু-শাসন",
+      "topic": "মূল্যবোধের ধারণা, উৎপত্তি, বৈশিষ্ট্য ও শ্রেণিবিভাগ",
+      "q": "নৈতিকতার (Morality) উৎপত্তি প্রধানত কোথায় থেকে ঘটে?",
+      "options": [
+        "সংবিধান থেকে",
+        "মানুষের বিবেক ও সামাজিক রীতি-নীতি থেকে",
+        "আদালতের আদেশ থেকে",
+        "আন্তর্জাতিক চুক্তি থেকে"
+      ],
+      "ans": 1,
+      "explain": "নৈতিকতা মানুষের ভেতরের বিবেক, ধর্মীয় অনুশাসন ও সমাজ স্বীকৃত আচার-আচরণ থেকে উৎপত্তি লাভ করে।"
+    },
+    {
+      "id": 49,
+      "subject": "নৈতিকতা, মূল্যবোধ ও সু-শাসন",
+      "topic": "সু-শাসনের মূল স্তম্ভ ও সামাজিক মূল্যবোধের সম্পর্ক",
+      "q": "তথ্য অধিকার আইন (Right to Information Act) সু-শাসনের কোন স্তম্ভটিকে সবচেয়ে বেশি শক্তিশালী করে?",
+      "options": [
+        "জবাবদিহিতা",
+        "স্বচ্ছতা (Transparency)",
+        "অংশগ্রহণ",
+        "দক্ষতা"
+      ],
+      "ans": 1,
+      "explain": "তথ্য অধিকার আইন জনগণের তথ্য পাওয়ার সুযোগ নিশ্চিত করে প্রশাসনিক কাজে 'স্বচ্ছতা' আনয়ন করে। [৪০তম বিসিএস]"
+    },
+    {
+      "id": 50,
+      "subject": "নৈতিকতা, মূল্যবোধ ও সু-শাসন",
+      "topic": "মূল্যবোধের ধারণা, উৎপত্তি, বৈশিষ্ট্য ও শ্রেণিবিভাগ",
+      "q": "নিচের কোনটি মূল্যবোধের একটি অন্যতম প্রধান সামাজিক বৈশিষ্ট্য?",
+      "options": [
+        "এটি চিরকাল অপরিবর্তনশীল",
+        "এটি সমাজভেদে পরিবর্তনশীল ও আপেক্ষিক",
+        "এটি কেবল লিখিত আইনি দলিল",
+        "এটি সর্বদাই রাজনৈতিক"
+      ],
+      "ans": 1,
+      "explain": "মূল্যবোধ সমাজ, সংস্কৃতি ও সময়ের পরিবর্তনের সাথে পরিবর্তিত হয়; তাই এটি আপেক্ষিক ও স্থান-কাল-পাত্রভেদে রূপান্তরযোগ্য।"
+    }
+  ]
+}
