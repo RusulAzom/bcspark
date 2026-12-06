@@ -754,7 +754,7 @@ export default function BCSExamEngine({
               )}
             </div>
 
-            <div className="mx-6 mb-4 rounded-xl p-3 bg-orange-50 border border-orange-200 text-xs text-gray-700 leading-relaxed">
+            {/* <div className="mx-6 mb-4 rounded-xl p-3 bg-orange-50 border border-orange-200 text-xs text-gray-700 leading-relaxed">
               <p className="font-semibold text-orange-700 mb-1">আপনি কি জানেন...?</p>
               <p>
                 BCSpark-এর স্পেশাল কনটেস্টে অংশ নিলে গুরুত্বপূর্ণ MCQ পড়াশোনার পাশাপাশি প্রতিদিন থাকছে একাধিক পুরস্কার জেতার সম্ভাবনা!
@@ -766,6 +766,21 @@ export default function BCSExamEngine({
                   className="text-blue-600 underline font-semibold"
                 >
                   Registration করুন
+                </a>
+                ।
+              </p>
+            </div>  */}
+            <div className="mx-6 mb-4 rounded-xl p-3 bg-orange-50 border border-orange-200 text-xs text-gray-700 leading-relaxed">
+              <p className="font-semibold text-orange-700 mb-1">সেলুলার স্কুল</p>
+              <p>
+                সেলুলার স্কুল চালিয়ে মাসে ২০,০০০+ টাকা আয় করুন, বিস্তারিত জানতে ইনবক্স করুন{' '}
+                <a
+                  href="https://wa.me/8801728282544"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-blue-600 underline font-semibold"
+                >
+                  হোয়াটসঅ্যাপ: +8801728282544
                 </a>
                 ।
               </p>
